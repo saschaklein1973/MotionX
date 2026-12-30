@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>MotionX 5.2.4</title><style>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>MotionX 5.2.5</title><style>
 .m468-strip{border:1px solid #ffffff22;background:#152c3b;border-radius:13px;padding:12px;margin:12px 0;display:grid;gap:8px}.m468-strip h3{margin:0}.m468-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #ffffff18;padding:7px 0}.m468-row span{text-align:right;white-space:nowrap;font-size:.88em}.m468-grid{display:grid;gap:8px;margin:10px 0}.m468-grid article{display:grid;gap:5px;background:#152c3b;border:1px solid #ffffff20;border-radius:10px;padding:12px}.m468-strip small{line-height:1.4}@media(max-width:360px){.m468-row{align-items:flex-start;flex-direction:column}.m468-row span{text-align:left}}
 
  .m467{display:grid;gap:12px}.m467 h3,.m467 h4,.m467 p{margin:0}.m467 h4{font-size:1.04em}.m467-toggle{display:flex;gap:8px}.m467-toggle button{flex:1}.m467-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.m467-metrics>div{background:#152c3b;border:1px solid #ffffff22;border-radius:12px;padding:10px 7px;display:grid;gap:6px;min-width:0;overflow-wrap:anywhere}.m467-metrics b{font-size:1.05em}.m467-fold{border-top:1px solid #ffffff22;padding:12px 0}.m467-fold summary{font-weight:700;cursor:pointer}.m467-fold p{margin:10px 0}.m467-tablewrap{overflow-x:auto;margin:8px 0}.m467-table{width:100%;border-collapse:collapse;font-size:.86em;table-layout:fixed}.m467-table th,.m467-table td{padding:9px 5px;text-align:right;border-bottom:1px solid #ffffff18;overflow-wrap:break-word}.m467-table th:first-child{width:46%;text-align:left}.m467-scores th:first-child{width:28%}.m467-table thead th{color:#aac0d1}.m467-score{display:grid;gap:4px}.m467-track{height:5px;border-radius:3px;background:#ffffff20;overflow:hidden}.m467-track span{height:100%;display:block;background:#9ce8cb}.m467-missing{opacity:.6}.m467-ref{display:grid;gap:5px;padding:12px 0;border-bottom:1px solid #ffffff20}.m467 small,.m467 p{line-height:1.45} @media(max-width:360px){.m467-metrics{grid-template-columns:1fr}.m467-table{font-size:.77em}}
@@ -248,7 +248,7 @@ body.m427-daily .m426-player{border-radius:14px;background:#172534;border-color:
 @media(max-width:550px){.m460-ref-grid{grid-template-columns:1fr;gap:8px}.m460-ref-item{padding:10px 12px}.m460-ref-item b{font-size:1.05rem;margin:3px 0}.m460-panel{padding:13px}.m461-controls{grid-template-columns:minmax(0,1fr)}.m461-entry button{width:100%;margin:4px 0}.m461-items{grid-template-columns:1fr}.m461-item{padding:12px}.m461-item h3{font-size:1.1rem}}
 .m524-demo{width:100%;box-sizing:border-box;border-radius:20px;background:linear-gradient(145deg,#19374b,#12232e);border:1px solid #6f9db04d;padding:16px;display:grid;gap:8px;align-content:center;color:#e9f4f9;overflow:hidden}.m524-demohead{display:grid;gap:3px}.m524-demohead small{font-weight:800;letter-spacing:.1em;color:#8cf1ca;font-size:.73rem}.m524-demohead strong{font-size:clamp(1.05rem,3vw,1.8rem)}.m524-demohead span,.m524-demo>small{color:#aecbd8}.m524-demo svg{display:block;width:100%;max-height:360px}.m524-motion{transform-box:view-box;transform-origin:var(--pivot-x) var(--pivot-y);animation: m524-lift 4s ease-in-out infinite}.m524-heel{animation-name:m524-heel}.m524-pump{animation-name:m524-pump}.m524-outer{transform-origin:180px 125px;animation-name:m524-outer}@keyframes m524-lift{0%,100%{transform:rotate(0)}50%{transform:rotate(-13deg)}}@keyframes m524-heel{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}@keyframes m524-pump{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(11deg)}}@keyframes m524-outer{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}.m524-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:12px 0}.m524-library article{border:1px solid #ffffff20;border-radius:15px;padding:10px}.m524-library p{font-size:.92rem}.m524-card details{margin:12px 0}.m524-card button{margin-top:12px}@media(prefers-reduced-motion:reduce){.m524-motion{animation:none}}
 
-</style><main><small>PERSÖNLICHES TRAINING · V5.2.4</small><h1>MotionX</h1><p>Stronger every day · Trainieren &amp; regenerieren</p><div id="screen"></div></main><div id="liveDock" hidden></div><nav id="nav"></nav><script>
+</style><main><small>PERSÖNLICHES TRAINING · V5.2.5</small><h1>MotionX</h1><p>Stronger every day · Trainieren &amp; regenerieren</p><div id="screen"></div></main><div id="liveDock" hidden></div><nav id="nav"></nav><script>
 const $=id=>document.getElementById(id), key='moveiq_v1';let db;try{db=JSON.parse(localStorage.getItem(key))||{}}catch{db={}};db.logs=Array.isArray(db.logs)?db.logs:[];const save=()=>{try{localStorage.setItem(key,JSON.stringify(db));cloudCapture();setTimeout(cloudSync,0);return true}catch{alert('Speichern fehlgeschlagen. Bitte exportieren.');return false}};const days=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'], types=['Regeneration','Fitnessstudio','VP300 – Rücken','Fitnessstudio','VP300 + Rehasport','Fitnessstudio','VP300 – Beinstabilität'];const areas=['Ischias','Unterer Rücken','Hüfte / Becken','Wadenbeinköpfchen rechts'];const defaults=areas.map((name,i)=>({id:'p'+i,name,active:true}));
 const configId='2600000000000';
 function validAreas(a){return Array.isArray(a)&&a.length<=40&&a.every(x=>x&&/^[a-zA-Z0-9_-]+$/.test(x.id)&&typeof x.name==='string'&&x.name.trim().length>0&&x.name.length<=80&&typeof x.active==='boolean')&&new Set(a.map(x=>x.id)).size===a.length;}
@@ -611,7 +611,7 @@ function mx4VideoLoad(i){let v=mx4Videos[i];if(!v)return;mx4VideoSelected=v;let 
 function mx4VideoSave(){if(mx4SaveBusy||!mx4VideoSelected)return;try{let m=mx4Value('mx4VideoMin',1,120),feel=$('mx4VideoFeel').value||'';if(mx4SaveLog('Daily Coach',{seconds:m*60,status:$('mx4VideoStatus')?.value==='vollständig'?'vollständig':'teilweise',feel,source:'video',video:mx4VideoSelected.id},mx4VideoSelected.name+' · '+m+' min'+(feel?' · '+feel:''))){mx4VideoSelected=null;go('Heute')}}catch(e){alert(e.message)}}
 function mx4Render(){let html='<div class="mx4buttons"><button class="secondary" onclick="go(\'Heute\')">← Übersicht</button></div>';if(mx4Route==='Daily')html+=mx4Session?mx4Stage():mx4Preview();else if(mx4Route==='Video')html+=mx4VideoPanel();else if(mx4Route==='Goal')html+=mx4Goal();else if(mx4Route==='BikeTimer')html+=mx4BikePanel();else html+=mx4Activity(mx4Route);$('screen').innerHTML=html;mx4AttachMusic();mx4FillVoices();mx4Paint();mx4BikePaint()}
 try{let x=JSON.parse(localStorage.getItem(MX4_DRAFT));if(x&&Array.isArray(x.list)&&x.list.length&&x.list.every(r=>mx4Moves[r.key]&&Number.isInteger(r.seconds)&&r.seconds>0)&&Number.isInteger(x.index)&&x.index>=0&&x.index<=x.list.length&&!x.test&&!db.logs.some(l=>l.id===x.id)){mx4Session=x;x.running=false;x.deadline=0;mx4FinishOpen=x.index>=x.list.length||x.finishOpen===true;mx4Store()}}catch{}
-const mx4OldRender=render;render=function(){mx4OldRender();if(page==='Heute')$('screen').insertAdjacentHTML('afterbegin',mx4Home());if(page==='MX4'){mx4Render();let nav=$('nav').querySelectorAll('button');nav[1]?.classList.add('active')}if(page==='Verlauf')$('screen').insertAdjacentHTML('beforeend',mx4History());if(page==='Einstellungen')$('screen').insertAdjacentHTML('afterbegin','<section class="card mx4panel"><h3>MotionX 5.2.4</h3><p>STRONGER EVERY DAY · Automatischer Tagesplan und geführtes Mitmachtraining. Bestehende Trainingsdaten und Synchronisierung bleiben im bisherigen Speicher.</p><button class="secondary" onclick="checkUpdate()">Update prüfen</button></section>');};
+const mx4OldRender=render;render=function(){mx4OldRender();if(page==='Heute')$('screen').insertAdjacentHTML('afterbegin',mx4Home());if(page==='MX4'){mx4Render();let nav=$('nav').querySelectorAll('button');nav[1]?.classList.add('active')}if(page==='Verlauf')$('screen').insertAdjacentHTML('beforeend',mx4History());if(page==='Einstellungen')$('screen').insertAdjacentHTML('afterbegin','<section class="card mx4panel"><h3>MotionX 5.2.5</h3><p>STRONGER EVERY DAY · Automatischer Tagesplan und geführtes Mitmachtraining. Bestehende Trainingsdaten und Synchronisierung bleiben im bisherigen Speicher.</p><button class="secondary" onclick="checkUpdate()">Update prüfen</button></section>');};
 const mx4OldGo=go;go=function(p){if(page==='MX4'&&p!=='MX4'){if(mx4Route==='BikeTimer')m437Leave();if(mx4Session?.running)mx4Pause();if(mx4MusicEl&&!mx4MusicEl.paused)mx4MusicEl.pause();if(mx4Bike?.start){mx4Bike.ms=mx4BikeElapsed();mx4Bike.start=0;mx4BikeStore()}}if(document.fullscreenElement&&p!=='MX4')document.exitFullscreen?.().catch(()=>{});mx4OldGo(p)};
 function mx4DockHTML(){let s;try{s=mx4Session}catch{return ''}if(!s||(page==='MX4'&&mx4Route==='Daily'))return '';return `<div><b>Daily Coach · <span id="mx4DockTime">${mx4Fmt(s.left)}</span></b> <button onclick="mx4Open('Daily')">Fortsetzen</button></div>`;}
 setInterval(()=>{mx4Update();mx4BikePaint()},200);setInterval(()=>{if(mx4Bike?.start)mx4BikeStore()},1000);
@@ -950,7 +950,7 @@ function m429WeekRow(date,r,s,i){
  }
  return `<div class="m41-planline">${label}<span class="m41-pill ${r.status.includes('Erledigt')?'done':''}">${esc(i===0&&r.status==='Offen'?'Heute eingeplant':r.status)}</span>${i===0&&['Offen','Teiltraining','Optional'].includes(r.status)?`<button class="secondary" onclick="m430OpenRow('${r.route}')">Öffnen</button>`:''}</div>`;
 }
-function m421Week(){let s=m41Snapshot();return `<section class="m41-card"><div class="m41-kicker">GESAMTPLAN · 5.2.4</div><h3>Heute, morgen und die Woche</h3><p class="m432-planstatus">${s.scheduled.length?`${s.scheduled.filter(x=>x.status==='done').length} von ${s.scheduled.length} geplanten Einheiten absolviert${s.scheduled.some(x=>x.status==='paused')?' · '+s.scheduled.filter(x=>x.status==='paused').length+' bewusst pausiert':''}`:'Heute keine Pflicht-Einheit'}${s.scheduled.length&&s.scheduled.every(x=>x.status!=='open')?' · ✓ Tagesplan abgeschlossen':''}</p>${[0,1,2,3,4,5,6].map(i=>{let date=dateOffset(i);return `<h3>${i===0?'Heute':i===1?'Morgen':esc(germanDate(date))}</h3>`+m421Rows(date,s).map(r=>m429WeekRow(date,r,s,i)).join('')}).join('')}<p class="m41-mini">${m430StudioOn()?'Vorschau mit Studiotagen und ergänzenden Einheiten.':'Heimtrainingsmodus: Studiotage werden nicht eingeplant.'} Wandern: maximal 10 km, lockeres Tempo (ca. 4 km/h), flache Strecke; bei Fußheberschwäche sofort abbrechen und ärztlich abklären. Daily Performance startet das geführte Heimtraining. Die Auswahl wird an Tagesform, Verlauf und Belastung angepasst; keine automatische Intensitätssteigerung ohne Freigabe.</p></section>`}
+function m421Week(){let s=m41Snapshot();return `<section class="m41-card"><div class="m41-kicker">GESAMTPLAN · 5.2.5</div><h3>Heute, morgen und die Woche</h3><p class="m432-planstatus">${s.scheduled.length?`${s.scheduled.filter(x=>x.status==='done').length} von ${s.scheduled.length} geplanten Einheiten absolviert${s.scheduled.some(x=>x.status==='paused')?' · '+s.scheduled.filter(x=>x.status==='paused').length+' bewusst pausiert':''}`:'Heute keine Pflicht-Einheit'}${s.scheduled.length&&s.scheduled.every(x=>x.status!=='open')?' · ✓ Tagesplan abgeschlossen':''}</p>${[0,1,2,3,4,5,6].map(i=>{let date=dateOffset(i);return `<h3>${i===0?'Heute':i===1?'Morgen':esc(germanDate(date))}</h3>`+m421Rows(date,s).map(r=>m429WeekRow(date,r,s,i)).join('')}).join('')}<p class="m41-mini">${m430StudioOn()?'Vorschau mit Studiotagen und ergänzenden Einheiten.':'Heimtrainingsmodus: Studiotage werden nicht eingeplant.'} Wandern: maximal 10 km, lockeres Tempo (ca. 4 km/h), flache Strecke; bei Fußheberschwäche sofort abbrechen und ärztlich abklären. Daily Performance startet das geführte Heimtraining. Die Auswahl wird an Tagesform, Verlauf und Belastung angepasst; keine automatische Intensitätssteigerung ohne Freigabe.</p></section>`}
 m42Week=m421Week;
 let m421Device=null,m421Char=null,m421Pulse=null,m421Last=0,m421Samples=[],m421Speech=0;
 function m421Paint(){let el=$('m421Pulse');if(!el)return;let fresh=m421Pulse!==null&&Date.now()-m421Last<6000;el.textContent=fresh?m421Pulse+' bpm':'—';let msg=!fresh?'Keine aktuellen Sensordaten':m421Pulse>115?'Widerstand oder Tempo reduzieren':m421Pulse<100?'Locker weiterfahren':'Im Orientierungsbereich';$('m421Status').textContent=msg;if(fresh&&mx4Bike?.start&&Date.now()-m421Speech>45000&&m421Pulse>115){m421Speech=Date.now();if('speechSynthesis' in window){let u=new SpeechSynthesisUtterance('Bitte etwas langsamer fahren oder den Widerstand reduzieren.');u.lang='de-DE';speechSynthesis.speak(u)}}}
@@ -1184,7 +1184,7 @@ function m432DailyBadge(state){return `<span class="m432-badge m432-${esc(state.
 function m425PlanFor(s,history=[]){let ds=m432DailyState(s,history);if(['avoid','done'].includes(ds.kind))return {blocked:true,name:ds.kind==='done'?'Daily Performance erledigt':'Daily Performance · nicht empfohlen',reason:ds.reason,list:[],minutes:0,dailyStatus:ds};let blocked=s.feedback||s.worse||['warning','pain'].includes(s.condition)||(s.pain!==null&&s.pain>=4);if(blocked)return {blocked:true,name:'Belastung prüfen',reason:'Beschwerden oder Warnzeichen erfasst. Kein neues Daily-Training starten, bis dies geklärt ist.',list:[],minutes:0};if(!s.condition)return {blocked:true,name:'Tagesform fehlt',reason:'Bitte zuerst die aktuelle Tagesform angeben.',list:[],minutes:0,dailyStatus:ds};if(history.some(x=>x.type==='Daily Coach'&&x.date===s.date&&x.mx4?.status==='vollständig'))return {blocked:true,name:'Daily Performance erledigt',reason:'Diese Einheit wurde heute bereits vollständig gespeichert.',list:[],minutes:0};let load=s.scheduled.some(x=>x.status==='done'&&x.idx!==-1)||s.extras.length>0||history.some(x=>x.date===s.date&&x.type==='Fitnessstudio'&&x.studioStatus!=='skipped'),tired=s.condition==='tired';let previous=history.filter(x=>x.type==='Daily Coach'&&x.date<s.date).sort((a,b)=>b.date.localeCompare(a.date)||Number(b.id)-Number(a.id))[0];let mode=tired||load?'seat':s.d%3===0?'floor':s.d%3===1?'stand':'seat';if(!tired&&!load&&previous?.mx4?.dailyMode===mode)mode=mode==='seat'?'floor':mode==='floor'?'stand':'seat';let minutes=tired?6:load?8:10,base=mode==='seat'?['march','heel','side','chest','posture']:mode==='stand'?['shift','squat','shift']:['tilt','bridge'];let start=mode==='seat'?'calm':mode==='stand'?'warm':'tilt';let list=[{key:start,seconds:60}];for(let i=0;i<minutes-2;i++){list.push({key:base[i%base.length],seconds:tired?30:40},{key:'break',seconds:tired?30:20})}list.push({key:'finish',seconds:60});return {blocked:false,mode,name:mode==='seat'?'Mobilität & Koordination':mode==='stand'?'Stand & Stabilität':'Rumpf & Becken',reason:tired?'Kürzere Einheit im Sitzen.':load?'Ergänzung zur bereits erfassten Belastung.': 'Abwechslungsreicher Bewegungsablauf aus bekannten Übungen.',list,minutes,dailyStatus:ds};}
 function m425CurrentPlan(){return m425PlanFor(m41Snapshot(),db.logs)}
 function m425Position(mode){return mode==='seat'?'Stabiler Stuhl ohne Rollen':mode==='floor'?'Bequem in Rückenlage auf der Matte': 'Fester Boden mit stabiler Abstützmöglichkeit';}
-function m425Start(){if(mx4Session){mx4Open('Daily');return}const p=m425CurrentPlan();if(p.blocked){alert(p.reason);return}if(!$('m425Ready')?.checked||!$('m425Clearance')?.checked){alert('Bitte Sicherheitscheck und therapeutische Freigabe für diese Übungen und Dauer bestätigen.');return}if(m423Blocked())return;m425Plan=p;m425MusicUserPaused=false;mx4Session={id:String(Date.now()),date:today(),name:p.name,mode:p.mode,dailyMode:p.mode,dailyKind:p.dailyKind,focus:p.focus,routineId:p.routineId,planMinutes:p.minutes,list:p.list,index:0,left:p.list[0].seconds,total:p.list.reduce((a,x)=>a+x.seconds,0),elapsed:0,completed:0,skips:0,running:false,deadline:0,test:false,heart:{n:0,sum:0,max:null},version:'5.2.4'};m425AuthorizedId=mx4Session.id;mx4FinishOpen=false;mx4Store();mx4AudioUnlock();mx4Route='Daily';go('MX4');m425MusicStart();mx4Play();}
+function m425Start(){if(mx4Session){mx4Open('Daily');return}const p=m425CurrentPlan();if(p.blocked){alert(p.reason);return}if(!$('m425Ready')?.checked||!$('m425Clearance')?.checked){alert('Bitte Sicherheitscheck und therapeutische Freigabe für diese Übungen und Dauer bestätigen.');return}if(m423Blocked())return;m425Plan=p;m425MusicUserPaused=false;mx4Session={id:String(Date.now()),date:today(),name:p.name,mode:p.mode,dailyMode:p.mode,dailyKind:p.dailyKind,focus:p.focus,routineId:p.routineId,planMinutes:p.minutes,baseMinutes525:p.baseMinutes??p.minutes,list:p.list,index:0,left:p.list[0].seconds,total:p.list.reduce((a,x)=>a+x.seconds,0),elapsed:0,completed:0,skips:0,running:false,deadline:0,test:false,heart:{n:0,sum:0,max:null},version:'5.2.5'};m425AuthorizedId=mx4Session.id;mx4FinishOpen=false;mx4Store();mx4AudioUnlock();mx4Route='Daily';go('MX4');if(m525Guided()){m525Announce();mx4Paint();}else{m425MusicStart();mx4Play();}}
 function m425Chooser(){const snap=m41Snapshot(),p=m425CurrentPlan();return `<section class="card m425-setup"><div class="mx4kicker">DAILY PERFORMANCE</div><h2>${esc(p.name)}</h2>${m432DailyBadge(p.dailyStatus||m432DailyState(snap,db.logs))}<p>${esc(p.reason)}</p>${mx4Session?'<button class="mx4primary" onclick="mx4Open(\'Daily\')">Training fortsetzen</button>':p.blocked?'':`<div class="m425-total"><b>${p.minutes} min</b><span>${esc(m425Position(p.mode))}</span></div><div class="m425-steps">${[...new Set(p.list.filter(x=>!mx4Moves[x.key].rest).map(x=>x.key))].map(k=>`<div><b>${esc(mx4Moves[k].title)}</b><small>${esc(mx4Moves[k].desc)}</small></div>`).join('')}</div>${mx4Safety()}<label><input id="m425Ready" type="checkbox"> Aktuell keine neue Schwäche, Taubheit, unsicherer Gang oder zunehmenden Beschwerden.</label><label><input id="m425Clearance" type="checkbox"> Die angezeigten Übungen und der Umfang sind für mich therapeutisch freigegeben und bereits verträglich; keine zusätzliche Belastungssteigerung.</label><button class="mx4primary m425-start" onclick="m425Start()">▶ Training starten</button>`}<p class="mx4small">Bekannte Übungen mit Text, Übungsbild, Countdown und Trainerstimme. Kein Hanteltraining, keine Wanderclips.</p></section>${m41CheckPanel(snap)}<section class="card m425-setup"><h3>Brustgurt</h3>${m425HeartHTML(true)}</section><section class="card m425-setup">${m425MusicHTML()}</section>`}
 function m425HeartHTML(setup=false){return `<div class="m425-hr"><div><small>LIVE-PULS</small><strong id="m425Pulse">—</strong><span> bpm</span></div><div><p id="m425HRStatus">${esc(m424HRStatus)}</p>${setup?'<button class="secondary" onclick="m424ConnectHR()">Brustgurt verbinden</button><button class="secondary" onclick="m424DisconnectHR()">Trennen</button>':''}</div></div>`}
 function m425PaintHeart(){let e=$('m425Pulse');if(!e)return;let n=m424Fresh('pulse');e.textContent=n===null?'—':String(n);let st=$('m425HRStatus');if(st)st.textContent=n===null?m424HRStatus+' · keine aktuellen Messwerte':m424HRStatus;}
@@ -1360,7 +1360,7 @@ render();
 setTimeout(cloudSync,0);setInterval(()=>{if(!document.hidden)cloudSync()},60000);window.addEventListener("online",cloudSync);window.addEventListener("pageshow",cloudSync);document.addEventListener("visibilitychange",()=>{if(!document.hidden)cloudSync()});
 const m423Render=render;render=function(){m423Render();if(page==='Einstellungen')$('screen').insertAdjacentHTML('beforeend',m430ModeControl()+m428ArmControl());if(page==='Einstellungen')$('screen').insertAdjacentHTML('beforeend',`<section class="card"><h3>Trainingsstatus reparieren</h3><p>Nur offene Entwürfe zurücksetzen. Gespeicherte Einheiten bleiben erhalten.</p><button class="secondary" onclick="m423Reset()">Offene Trainingsentwürfe zurücksetzen</button></section>`);};
 const m432PriorPlay=mx4Play;mx4Play=function(){if(mx4Session&&!mx4Session.test&&!mx4Session.running){let ds=m432DailyState(m41Snapshot(),db.logs);if(['avoid','done'].includes(ds.kind)){alert(ds.reason+' Ein offener Entwurf bleibt erhalten.');return;}}return m432PriorPlay();};
-var m423Ready=true;const motionVersion='5.2.4';let updateChecking=false;async function checkUpdate(){if(updateChecking||!/^https?:$/.test(location.protocol))return;updateChecking=true;try{let u=new URL(location.href);u.searchParams.set('_check',Date.now());let r=await fetch(u.href,{cache:'no-store'});if(!r.ok)return;let t=await r.text();let m=t.match(/<title>MotionX ([0-9.]+)<\/title>/);if(m&&m[1]!==motionVersion&&!$('updateNotice')){let n=document.createElement('div');n.id='updateNotice';n.textContent='Neue Version '+m[1]+' verfügbar. ';let b=document.createElement('button');b.textContent='Aktualisieren';b.onclick=()=>{if((vpActive&&timer)||mx4Session?.running||mx4Bike?.start||armEnd>Date.now()||m41State?.running){alert('Bitte Training zuerst verlassen oder abschließen.');return}let v=new URL(location.href);v.searchParams.delete('_check');v.searchParams.set('v',m[1]);v.searchParams.set('_reload',Date.now());location.href=v.href};n.append(b);let c=document.createElement('button');c.textContent='Später';c.onclick=()=>n.remove();n.append(c);document.body.append(n)}}catch{}finally{updateChecking=false}}document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});window.addEventListener('pageshow',checkUpdate);setInterval(()=>{if(!document.hidden)checkUpdate()},300000);
+var m423Ready=true;const motionVersion='5.2.5';let updateChecking=false;async function checkUpdate(){if(updateChecking||!/^https?:$/.test(location.protocol))return;updateChecking=true;try{let u=new URL(location.href);u.searchParams.set('_check',Date.now());let r=await fetch(u.href,{cache:'no-store'});if(!r.ok)return;let t=await r.text();let m=t.match(/<title>MotionX ([0-9.]+)<\/title>/);if(m&&m[1]!==motionVersion&&!$('updateNotice')){let n=document.createElement('div');n.id='updateNotice';n.textContent='Neue Version '+m[1]+' verfügbar. ';let b=document.createElement('button');b.textContent='Aktualisieren';b.onclick=()=>{if((vpActive&&timer)||mx4Session?.running||mx4Bike?.start||armEnd>Date.now()||m41State?.running){alert('Bitte Training zuerst verlassen oder abschließen.');return}let v=new URL(location.href);v.searchParams.delete('_check');v.searchParams.set('v',m[1]);v.searchParams.set('_reload',Date.now());location.href=v.href};n.append(b);let c=document.createElement('button');c.textContent='Später';c.onclick=()=>n.remove();n.append(c);document.body.append(n)}}catch{}finally{updateChecking=false}}document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});window.addEventListener('pageshow',checkUpdate);setInterval(()=>{if(!document.hidden)checkUpdate()},300000);
 var m439Message='WeightIQ · noch nicht abgerufen',m439Busy=false,m439Last=0,m439Owner=null;
 function m439Enabled(){return localStorage.getItem('motionx_weight_auto')!=='off'}
 function m439Status(t){m439Message=t;let e=$('m439Status');if(e)e.textContent=t;}
@@ -1503,7 +1503,7 @@ function m440MetricRows(a,b){
 function m440Text(data=m440Data()){
  let {range,current:a,prior:b}=data,review=m440Review(a);
  const value=(n,unit)=>n===null?'nicht erfasst':m440Fmt(n)+unit;
- let l=['MOTIONX · WOCHENBERICHT · 5.2.4',germanDate(range.start)+' bis '+germanDate(range.through)+(range.partial?' (laufende Woche, '+range.days+' von 7 Tagen)':''),'Vergleichszeitraum: '+germanDate(range.priorStart)+' bis '+germanDate(range.priorEnd)+' (gleiche Anzahl Wochentage)','', 'TRAININGSÜBERBLICK (nur gespeicherte Daten)'];
+ let l=['MOTIONX · WOCHENBERICHT · 5.2.5',germanDate(range.start)+' bis '+germanDate(range.through)+(range.partial?' (laufende Woche, '+range.days+' von 7 Tagen)':''),'Vergleichszeitraum: '+germanDate(range.priorStart)+' bis '+germanDate(range.priorEnd)+' (gleiche Anzahl Wochentage)','', 'TRAININGSÜBERBLICK (nur gespeicherte Daten)'];
  for(let [label,v,p,unit] of m440MetricRows(a,b))l.push(label+': '+value(v,unit)+' | Vorwoche: '+value(p,unit));
  l.push('Einheiten bewusst pausiert: '+a.paused,'Einheiten ohne erfasste Dauer: '+a.unknownTime+' (keine Minuten geschätzt)','', 'TRAININGSARTEN');
  for(const [name,v] of Object.entries(a.byType))if(v.entries.length)l.push(name+': '+v.full+' vollständig, '+v.partial+' teilweise, '+v.paused+' pausiert'+(v.timed?' · '+m440Fmt(v.seconds/60)+' min erfasst':'')+(v.unknownTime?' · '+v.unknownTime+' ohne Zeitangabe':''));
@@ -2320,7 +2320,7 @@ m429Preview=function(date,r,s){
  const p=m425PlanFor(m454Day(s,date,true),db.logs),header='<div class="m429-forecast"><small class="m429-date">'+esc(germanDate(date))+' · Vorschau bei normaler Tagesform</small>';
  if(p.blocked)return header+'<p>'+esc(p.reason)+'</p></div>';
  let moves=p.list.filter(x=>!mx4Moves[x.key].rest);
- return header+'<h4>'+esc(p.name)+' · '+p.minutes+' Min.</h4><p>'+esc(p.reason)+'</p>'+m429List(moves.map((x,i)=>[(i+1)+'. '+mx4Moves[x.key].title,x.seconds+' Sek. · danach 20 Sek. Wechselpause']))+'<p>Abschluss: 1 Min. Erholung. Der tatsächliche Plan wird am Trainingstag geprüft.</p></div>';
+ return header+'<h4>'+esc(p.name)+' · '+p.minutes+' Min.</h4><p>'+esc(p.reason)+'</p>'+m429List(moves.map((x,i)=>[(i+1)+'. '+m525Label(x),x.seconds+' Sek. · danach 20 Sek. Wechselpause']))+'<p>Abschluss: 1 Min. Erholung. Der tatsächliche Plan wird am Trainingstag geprüft.</p></div>';
 };
 // New pose cards share one self-contained image. No external video, no protected media.
 const m454VisualPrior=m452Visual;
@@ -2459,7 +2459,7 @@ const M456_CLIPS=Object.freeze({
  brace:{id:'W8GiulHvhrc',by:'Physio Team Laun',start:37,end:60}
 });
 // No new exercise or duration; use the existing automatic selection and safety rules.
-function m456Compatible(s){return !!(s&&!s.test&&!m426VideoSession()&&Array.isArray(s.list)&&s.list.length&&s.list.every(r=>mx4Moves[r.key]?.rest||M456_CLIPS[r.key]));}
+function m456Compatible(s){return !!(s&&!s.test&&!m525Guided(s)&&!m426VideoSession()&&Array.isArray(s.list)&&s.list.length&&s.list.every(r=>mx4Moves[r.key]?.rest||M456_CLIPS[r.key]));}
 function m456Here(){return page==='MX4'&&mx4Route==='Daily'&&m456Compatible(mx4Session)&&!mx4FinishOpen&&mx4Session.index<mx4Session.list.length;}
 function m456Row(){return mx4Session?.list?.[mx4Session.index]}
 function m456Clip(){return M456_CLIPS[m456Row()?.key]}
@@ -2470,7 +2470,7 @@ function m456Setup(){
  if(mx4Session||p.blocked)return m455PriorCoach();
  const r=p.list.filter(x=>!mx4Moves[x.key].rest),secs=r.reduce((a,x)=>a+x.seconds,0);
  const sources=[...new Set(r.map(x=>x.key))].map(k=>'<div class="m456-source"><div><b>'+esc(mx4Moves[k].title)+'</b><small>'+esc(M456_CLIPS[k].by)+(M456_CLIPS[k].international?' · internationales Video':' · deutsches Video')+'</small></div><a href="'+m456Original(k)+'" target="_blank" rel="noopener noreferrer">Original ↗</a></div>').join('');
- return '<section class="m456-plan"><div class="m456-hero"><div><span class="m456-kicker">MOTIONX · DAILY COACH</span><h2>'+esc(p.name)+'</h2><p>'+esc(p.reason)+'</p></div><div class="m456-duration"><b>'+p.minutes+'</b><span>MINUTEN</span></div></div><div class="m456-summary"><span><b>'+r.length+'</b> Übungen</span><span><b>'+mx4Fmt(secs)+'</b> Bewegung</span><span><b>'+mx4Fmt(p.minutes*60-secs)+'</b> Wechsel &amp; Abschluss</span></div><div class="m456-setup-grid"><div class="m456-routine"><h3>Dein heutiger Ablauf</h3>'+r.map((x,i)=>'<div class="m456-row"><span class="m456-number">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(mx4Moves[x.key].title)+'</b><small>'+esc(mx4Moves[x.key].tag)+'</small></div><b class="m456-rowtime">'+x.seconds+' s</b></div>').join('')+'<div class="m456-row m456-end-row"><span class="m456-number">✓</span><div><b>Abschluss</b><small>Nach jeder Übung 20 Sek. Wechselpause</small></div><b>60 s</b></div></div><div class="m456-startbox"><h3>Bereit für dein Training?</h3><p>Auf der Matte · Videos wechseln automatisch, mit deutschem MotionX-Coach.</p><label class="m452-check"><input id="m425Ready" type="checkbox">Keine neue Schwäche, Taubheit, Gangunsicherheit oder zunehmenden Beschwerden.</label><label class="m452-check"><input id="m425Clearance" type="checkbox">Die angezeigten Übungen und der Umfang sind fachlich freigegeben und bereits verträglich.</label><button class="m456-mainbutton" onclick="m425Start()">▶ Training starten</button><small>Mit dem Start werden YouTube-Videos geladen. Originalton bleibt stumm. Bei Spotify separat bleiben auch MotionX-Ansagen stumm.</small><small>Bei blockierten Videos pausiert die Übungszeit. Nur tatsächlich mitmachen, keine fremden Wiederholungszahlen übernehmen.</small></div></div>'+m454DoseCard(p)+m460TodayCard(p)+m460Library()+'<details class="m456-details"><summary>Musik &amp; Trainerstimme</summary>'+m425MusicHTML()+'</details><details class="m456-details"><summary>Videobeispiele &amp; Quellen</summary><p>Deutsche Traineransagen von MotionX; drei internationale Vorführungen laufen ohne Originalton. Die Videos sind Bewegungsvorlagen, keine persönliche Verordnung.</p>'+sources+'</details><details class="m456-details"><summary>Brustgurt</summary>'+m425HeartHTML(true)+'</details><details class="m456-details"><summary>Tagesform ändern</summary>'+m41CheckPanel(snap)+'</details></section>';
+ return '<section class="m456-plan"><div class="m456-hero"><div><span class="m456-kicker">MOTIONX · DAILY COACH</span><h2>'+esc(p.name)+'</h2><p>'+esc(p.reason)+'</p></div><div class="m456-duration"><b>'+p.minutes+'</b><span>MINUTEN</span></div></div><div class="m456-summary"><span><b>'+r.length+'</b> Übungen</span><span><b>'+mx4Fmt(secs)+'</b> Bewegung</span><span><b>'+mx4Fmt(p.minutes*60-secs)+'</b> Wechsel &amp; Abschluss</span></div><div class="m456-setup-grid"><div class="m456-routine"><h3>Dein heutiger Ablauf</h3>'+r.map((x,i)=>'<div class="m456-row"><span class="m456-number">'+String(i+1).padStart(2,'0')+'</span><div><b>'+esc(m525Label(x))+'</b><small>'+esc(mx4Moves[x.key].tag)+'</small></div><b class="m456-rowtime">'+x.seconds+' s</b></div>').join('')+'<div class="m456-row m456-end-row"><span class="m456-number">✓</span><div><b>Abschluss</b><small>Nach jeder Übung 20 Sek. Wechselpause</small></div><b>60 s</b></div></div><div class="m456-startbox"><h3>Bereit für dein Training?</h3><p>Auf der Matte · Videos wechseln automatisch, mit deutschem MotionX-Coach.</p><label class="m452-check"><input id="m425Ready" type="checkbox">Keine neue Schwäche, Taubheit, Gangunsicherheit oder zunehmenden Beschwerden.</label><label class="m452-check"><input id="m425Clearance" type="checkbox">Die angezeigten Übungen und der Umfang sind fachlich freigegeben und bereits verträglich.</label><button class="m456-mainbutton" onclick="m425Start()">▶ Training starten</button><small>Mit dem Start werden YouTube-Videos geladen. Originalton bleibt stumm. Bei Spotify separat bleiben auch MotionX-Ansagen stumm.</small><small>Bei blockierten Videos pausiert die Übungszeit. Nur tatsächlich mitmachen, keine fremden Wiederholungszahlen übernehmen.</small></div></div>'+m454DoseCard(p)+m460TodayCard(p)+m460Library()+'<details class="m456-details"><summary>Musik &amp; Trainerstimme</summary>'+m425MusicHTML()+'</details><details class="m456-details"><summary>Videobeispiele &amp; Quellen</summary><p>Deutsche Traineransagen von MotionX; drei internationale Vorführungen laufen ohne Originalton. Die Videos sind Bewegungsvorlagen, keine persönliche Verordnung.</p>'+sources+'</details><details class="m456-details"><summary>Brustgurt</summary>'+m425HeartHTML(true)+'</details><details class="m456-details"><summary>Tagesform ändern</summary>'+m41CheckPanel(snap)+'</details></section>';
 }
 m41Coach=m456Setup;mx4Preview=m456Setup;
 let m456Player=null,m456Host=null,m456Generation=0,m456Ready=false,m456Intent=false,m456Target='',m456Loaded='',m456Status='Bereit',m456LastTime=null,m456LastWall=0,m456Frac=0,m456Index=-1,m456LoadAt=0,m456LastProgress=0,m456Failed=false;
@@ -2724,7 +2724,7 @@ function m460TodayCard(p){
 }
 function m460Library(){
  const keys=['tilt','kneeRoll','brace','heelSlide','kneeOpen','butterfly','bridge'];
- return '<details class="m456-details"><summary>Übungsbibliothek · '+keys.length+' Videoübungen</summary><p>Alle bekannten Übungen zum Nachlesen. Sie werden vom Coach ausgewählt. Keine zusätzliche Einheit aus dieser Bibliothek.</p><div class="m460-library-list">'+keys.map(k=>'<article><small>'+esc(mx4Moves[k].tag)+'</small><h4>'+esc(mx4Moves[k].title)+'</h4><p>'+esc(mx4Moves[k].desc)+'</p><a href="'+m456Original(k)+'" target="_blank" rel="noopener noreferrer">Originalvideo ↗</a><small>'+esc(M456_CLIPS[k].by)+(M456_CLIPS[k].international?' · ohne deutsche Originalsprache':'')+(k==='bridge'?' · nur im aktiven Heimtraining':'')+'</small></article>').join('')+'</div></details>';
+ return '<details class="m456-details"><summary>Übungsbibliothek · '+keys.length+' Videoübungen</summary><p>Alle bekannten Übungen zum Nachlesen. Sie werden vom Coach ausgewählt. Keine zusätzliche Einheit aus dieser Bibliothek.</p><div class="m460-library-list">'+keys.map(k=>'<article><small>'+esc(mx4Moves[k].tag)+'</small><h4>'+esc(mx4Moves[k].title)+'</h4><p>'+esc(mx4Moves[k].desc)+'</p><a href="'+(M525_SOURCES[k]?.url||m456Original(k))+'" target="_blank" rel="noopener noreferrer">Optionale Fachanleitung ↗</a><small>'+esc(M456_CLIPS[k].by)+(M456_CLIPS[k].international?' · ohne deutsche Originalsprache':'')+(k==='bridge'?' · nur im aktiven Heimtraining':'')+'</small></article>').join('')+'</div></details>';
 }
 function m460FullReference(session){
  const r=m460Parse(session?.routineId);
@@ -2936,7 +2936,7 @@ function m465SeatRoutine(keys,date,minutes){const valid=M465_SEAT.filter(k=>keys
 // Do not use seated sessions as evidence for progression of the established mat exercise plan.
 const m465OldDailyLogs=m454DailyLogs;m454DailyLogs=function(s,h,kind){return m465OldDailyLogs(s,h,kind).filter(x=>!String(x.mx4?.routineId||'').startsWith('seat465-'));};
 const m465PlanPrior=m425PlanFor;m425PlanFor=function(s,h=[]){const p=m465PlanPrior(s,h),pref=m465ReadSeat();if(p.blocked||p.dailyKind!=='mobility'||!pref.on||pref.keys.length<3)return p;const minutes=Math.min(p.minutes,M454_LADDERS.mobility[0]),r=m465SeatRoutine(pref.keys,s.date,minutes);if(!r)return p;return {...p,mode:'seat',name:'Mobility · Sitzvariante',reason:p.reason+' Freigegebene Sitzrotation statt Matte; keine zusätzliche Einheit.',minutes,list:r.list,routineId:r.id,dose:{...p.dose,minutes,stage:1,reason:'Sitzvariante am Einstiegsumfang, ohne automatische Verlängerung.'}};};
-function m465SeatSetup(p){return '<section class="m456-plan"><div class="m456-hero"><div><span class="m456-kicker">MOTIONX · SITZ-MOBILITY</span><h2>'+esc(p.name)+'</h2><p>'+esc(p.reason)+'</p></div><div class="m456-duration"><b>'+p.minutes+'</b><span>MINUTEN</span></div></div><div class="m456-routine"><h3>Heutige freigegebene Auswahl</h3>'+p.list.filter(r=>!mx4Moves[r.key].rest).map((r,i)=>'<div class="m456-row"><span class="m456-number">'+(i+1)+'</span><div><b>'+esc(mx4Moves[r.key].title)+'</b><small>'+esc(mx4Moves[r.key].desc)+'</small></div><b>40 s</b></div>').join('')+'<small>20 Sek. Wechselpause nach jedem Durchgang, 60 Sek. Ausklang. Eigener Rhythmus, kein Wiederholungsziel.</small></div><div class="m456-startbox"><label class="m452-check"><input id="m425Ready" type="checkbox"> Keine neue Schwäche, Taubheit, Gangunsicherheit oder zunehmenden Beschwerden.</label><label class="m452-check"><input id="m425Clearance" type="checkbox"> Diese konkreten Übungen und die Dauer sind fachlich freigegeben und bereits verträglich.</label><button class="m456-mainbutton" onclick="m425Start()">▶ Sitz-Mobility starten</button></div></section>'+m465SeatPanel()+m460Library()+'<details class="m456-details"><summary>Tagesform ändern</summary>'+m41CheckPanel(m41Snapshot())+'</details>';}
+function m465SeatSetup(p){return '<section class="m456-plan"><div class="m456-hero"><div><span class="m456-kicker">MOTIONX · SITZ-MOBILITY</span><h2>'+esc(p.name)+'</h2><p>'+esc(p.reason)+'</p></div><div class="m456-duration"><b>'+p.minutes+'</b><span>MINUTEN</span></div></div><div class="m456-routine"><h3>Heutige freigegebene Auswahl</h3>'+p.list.filter(r=>!mx4Moves[r.key].rest).map((r,i)=>'<div class="m456-row"><span class="m456-number">'+(i+1)+'</span><div><b>'+esc(m525Label(r))+'</b><small>'+esc(r.side?m525Guide(r)[1]:mx4Moves[r.key].desc)+'</small></div><b>'+r.seconds+' s</b></div>').join('')+'<small>20 Sek. Wechselpause nach jedem Durchgang, 60 Sek. Ausklang. Eigener Rhythmus, kein Wiederholungsziel.</small></div><div class="m456-startbox"><label class="m452-check"><input id="m425Ready" type="checkbox"> Keine neue Schwäche, Taubheit, Gangunsicherheit oder zunehmenden Beschwerden.</label><label class="m452-check"><input id="m425Clearance" type="checkbox"> Diese konkreten Übungen und die Dauer sind fachlich freigegeben und bereits verträglich.</label><button class="m456-mainbutton" onclick="m425Start()">▶ Sitz-Mobility starten</button></div></section>'+m465SeatPanel()+m460Library()+'<details class="m456-details"><summary>Tagesform ändern</summary>'+m41CheckPanel(m41Snapshot())+'</details>';}
 const m465SetupPrior=m456Setup;m456Setup=function(){const p=m425CurrentPlan();if(!mx4Session&&!p.blocked&&p.mode==='seat')return m465SeatSetup(p);return m465SetupPrior()+(mx4Session?'':m465SeatPanel());};m41Coach=m456Setup;mx4Preview=m456Setup;
 const m465VisualPrior=m452Visual;m452Visual=function(k,next){if(mx4Session?.mode==='seat'&&M465_LOCAL[k])return '<video class="m465-video" muted loop playsinline controls autoplay preload="metadata" src="'+esc(m465VideoUrl(k))+'"></video><small>Schematische Bewegung · eigenes Tempo</small>';return m465VisualPrior(k,next);};
 function m465SeatListen(){const s=mx4Session,r=s?.list?.[s.index];if(s?.mode!=='seat'||!r||!M464_TRACKS[r.key])return;mx4Pause();m464Listen(r.key,document.querySelector('.m452-side'));}
@@ -3009,7 +3009,7 @@ const m466HubPrior=trainingHub;
 trainingHub=function(){return m466HubPrior()+m466Markup();};
 const m466HomePrior=mx4Home;
 mx4Home=function(){return m466HomePrior()+m466Markup();};
-function m466PlanSignature(p){return JSON.stringify([p.blocked,p.mode,p.dailyKind,p.minutes,p.list?.map(x=>[x.key,x.seconds])]);}
+function m466PlanSignature(p){return JSON.stringify([p.blocked,p.mode,p.dailyKind,p.minutes,p.list?.map(x=>[x.key,x.seconds,x.side||null])]);}
 const m466SetupPrior=m456Setup;
 m456Setup=function(){
  const html=m466SetupPrior();
@@ -3080,7 +3080,7 @@ render=function(){m467RenderPrior();if(page==='Verlauf'&&!$('m467Progress'))$('s
 // Broad movement areas, not isolated muscle activation or measured muscular load.
 const M468_AREAS=Object.freeze({back:'Rücken & Rumpf',hip:'Hüfte & Becken',legs:'Beine & Füße',upper:'Schultern, Brust & Nacken',calm:'Haltung & Atmung'});
 const M468_KEYS=Object.freeze({tilt:'back',kneeRoll:'back',brace:'back',heelSlide:'legs',kneeOpen:'hip',butterfly:'hip',bridge:'hip',calm:'calm',shoulders:'upper',posture:'back',look:'upper',breath:'calm',march:'legs',heel:'legs',side:'hip',chest:'upper',lean:'back',rhythm:'legs',shift:'legs',squat:'legs',footPump524:'legs',footLift524:'legs',footHeel524:'legs',footOuter524:'legs'});
-function m468Eligible(s){return !!(s&&!s.test&&['4.6.8','4.7.0','5.2.1','5.2.2','5.2.3','5.2.4'].includes(s.version)&&['mobility','active'].includes(s.dailyKind)&&Array.isArray(s.list));}
+function m468Eligible(s){return !!(s&&!s.test&&['4.6.8','4.7.0','5.2.1','5.2.2','5.2.3','5.2.4','5.2.5'].includes(s.version)&&['mobility','active'].includes(s.dailyKind)&&Array.isArray(s.list));}
 function m468Finished(s){
  if(!m468Eligible(s)||!Array.isArray(s.completedMoves468))return [];
  const map=new Map();
@@ -3383,7 +3383,7 @@ function m523FootCard(){
 const m523HubPrior=trainingHub;
 trainingHub=function(){return m523HubPrior()+m523FootCard();};
 
-// 5.2.4 · Focused, low-load seated ankle and lower-leg work in the existing mobility slots.
+// 5.2.5 · Focused, low-load seated ankle and lower-leg work in the existing mobility slots.
 const M524_FOOT_KEYS=['footPump524','footLift524','footHeel524','footOuter524'];
 const m524PlanPrior=m425PlanFor;
 m425PlanFor=function(s,h=[]){
@@ -3429,8 +3429,250 @@ m465SeatSetup=function(p){
 };
 m523FootCard=function(){
  const p=m425CurrentPlan(),todayFoot=String(p.routineId||'').startsWith('foot524-');
- return '<section class="card m524-card"><div class="m524-demohead"><small>GEZIELTE MOBILITY</small><h3>Wadenbeinköpfchen &amp; Fußhebung</h3></div><p>Donnerstag und Sonntag · automatisch im Mobility-Plan, sofern die Tagesform es erlaubt. Vier Übungen im Sitzen, 5 Min. insgesamt, kein Zusatzgewicht.</p>'+(todayFoot?'<button class="primary" onclick="mx4Open(\'Coach\')">Heutiges Fußtraining öffnen</button>':'<small>MotionX zeigt die Einheit am vorgesehenen Tag. Kein zusätzliches Nachholtraining.</small>')+'<details><summary>Übungen mit bewegten Anleitungen</summary><div class="m524-library">'+M524_FOOT_KEYS.map(k=>'<article>'+m524Demo(k)+'<h4>'+esc(mx4Moves[k].title)+'</h4><p>'+esc(mx4Moves[k].desc)+'</p></article>').join('')+'</div><p><a href="https://www.youtube.com/watch?v=lTdj7iziJbg" target="_blank" rel="noopener noreferrer">Deutsche Vorführung: Fußspitzen im Sitzen anheben ↗</a></p><p><a href="https://www.royalberkshire.nhs.uk/media/iz3hdgmm/ankle-range-of-movement-exercises_dec25.pdf" target="_blank" rel="noopener noreferrer">Physiotherapie · Bewegungsbeispiele (NHS)</a></p></details><small>Bei neuer Fußheberschwäche, Taubheit oder unsicherem Gang Belastung stoppen. Die Freigabe zur Steigerung der Wanderstrecke bleibt separat im Zielcoach.</small><button class="secondary" onclick="mx4Open(\'Goal\')">Zielcoach · Fußbereich öffnen</button></section>';
+ return '<section class="card m524-card"><div class="m524-demohead"><small>GEZIELTE MOBILITY</small><h3>Wadenbeinköpfchen &amp; Fußhebung</h3></div><p>Donnerstag und Sonntag · automatisch im Mobility-Plan, sofern die Tagesform es erlaubt. Vier Übungen im Sitzen, einseitige Bewegungen rechts und links getrennt, kein Zusatzgewicht.</p>'+(todayFoot?'<button class="primary" onclick="mx4Open(\'Coach\')">Heutiges Fußtraining öffnen</button>':'<small>MotionX zeigt die Einheit am vorgesehenen Tag. Kein zusätzliches Nachholtraining.</small>')+'<details><summary>Übungen mit bewegten Anleitungen</summary><div class="m524-library">'+M524_FOOT_KEYS.map(k=>'<article>'+m524Demo(k)+'<h4>'+esc(mx4Moves[k].title)+'</h4><p>'+esc(mx4Moves[k].desc)+'</p></article>').join('')+'</div><p><a href="https://www.youtube.com/watch?v=lTdj7iziJbg" target="_blank" rel="noopener noreferrer">Deutsche Vorführung: Fußspitzen im Sitzen anheben ↗</a></p><p><a href="https://www.royalberkshire.nhs.uk/media/iz3hdgmm/ankle-range-of-movement-exercises_dec25.pdf" target="_blank" rel="noopener noreferrer">Physiotherapie · Bewegungsbeispiele (NHS)</a></p></details><small>Bei neuer Fußheberschwäche, Taubheit oder unsicherem Gang Belastung stoppen. Die Freigabe zur Steigerung der Wanderstrecke bleibt separat im Zielcoach.</small><button class="secondary" onclick="mx4Open(\'Goal\')">Zielcoach · Fußbereich öffnen</button></section>';
 };
+
+// 5.2.5 — Exercise guidance and a separately controlled exercise clock.
+// No provider playback time, explanation, setup countdown, advertisements or waiting time is counted.
+function m525Guided(s=mx4Session){return !!(s&&!s.test&&!s.videoId&&['mobility','active'].includes(s.dailyKind)&&Array.isArray(s.list)&&s.list.length);}
+const M525_SIDES=new Set(['heelSlide','kneeOpen','heel','side','footPump524','footOuter524','lean']);
+const M525_ALTERNATING=new Set(['kneeRoll','look','march','rhythm','shift']);
+const M525_GUIDE={
+ heelSlide:['Rückenlage, beide Knie aufgestellt.','Die Ferse des vorgesehenen Beins langsam über die Matte nach vorn schieben und wieder heranziehen.','Ferse bleibt auf der Matte; anderes Bein, Becken und Rücken bleiben ruhig.'],
+ kneeOpen:['Rückenlage, beide Knie aufgestellt, Füße auf der Matte.','Das vorgesehene Knie ein kleines Stück nach außen öffnen und zur Mitte zurückführen.','Anderes Knie bleibt stehen, Becken nicht verdrehen; nicht nachdrücken.'],
+ kneeRoll:['Rückenlage, beide Knie bequem nebeneinander angewinkelt, Schultern auf der Matte.','Beide Knie gemeinsam ein kleines Stück zur Seite führen, zurück zur Mitte und zur anderen Seite.','Nicht einzeln öffnen; Schultern bleiben liegen.'],
+ tilt:['Rückenlage, Füße aufstellen, Arme locker ablegen.','Becken sanft kippen, den unteren Rücken etwas Richtung Matte bewegen, anschließend wieder lösen.','Nicht das Gesäß hochheben, nicht pressen; normal atmen.'],
+ brace:['Rückenlage, Knie aufgestellt, Arme und Kopf entspannt.','Bauch sanft anspannen, ruhig weiteratmen und wieder lösen.','Keine Sit-ups, nicht die Luft anhalten.'],
+ bridge:['Rückenlage, beide Füße aufgestellt, Arme locker ablegen.','Becken langsam anheben, kurz (2 Sekunden) halten, langsam absenken.','Beide Füße bleiben stehen, kein Hohlkreuz.'],
+ butterfly:['Rückenlage, Fußsohlen locker aneinander; beide Oberschenkel mit Kissen unterstützen.','Knie mit Unterstützung locker nach außen sinken lassen. Ruhig atmen, am Ende langsam zusammenführen.','Nicht nachdrücken. Früher lösen ist jederzeit möglich.'],
+ heel:['Auf stabilen Stuhl setzen, beide Füße auf den Boden.','Die Ferse des vorgesehenen Beins ein kleines Stück nach vorn aufsetzen und wieder zurückholen.','Rumpf ruhig, kein gewaltsames Hochziehen.'],
+ side:['Auf stabilen Stuhl setzen, Füße am Boden.','Den vorgesehenen Fuß seitlich aufsetzen und zur Ausgangsposition zurückholen.','Knie und Fuß entspannt, kein Rutschen vom Stuhl.'],
+ lean:['Aufrecht auf stabilen Stuhl setzen, beide Füße bleiben am Boden.','Zur angegebenen Seite leicht neigen und zur Mitte zurückkommen.','Kleine Bewegung; nicht verdrehen oder zur Endstellung ziehen.'],
+ footPump524:['Stabil sitzen, das angegebene Bein bequem ein wenig vorstrecken.','Den freien Fuß langsam nach oben und unten bewegen.','Bein ruhig halten, kein Zusatzwiderstand.'],
+ footOuter524:['Stabil sitzen, das angegebene Bein leicht vorstrecken.','Die Sohle sanft nach außen bewegen und zur Mitte zurückführen.','Knie bleibt ruhig, weder Zug noch Druck am Wadenbeinköpfchen.'],
+ footLift524:['Stabil sitzen, beide Fersen stehen am Boden.','Beide Vorfüße und Zehen langsam anheben und wieder absetzen.','Fersen unten lassen, vor Ermüdung ausruhen.'],
+ footHeel524:['Stabil sitzen, beide Füße bequem aufstellen.','Beide Fersen anheben und kontrolliert zurücksetzen.','Fußballen am Boden lassen, kein Zusatzgewicht.']
+};
+const M525_SOURCES={
+ heelSlide:{url:'https://www.southtees.nhs.uk/resources/active-knee-flexion/',name:'South Tees NHS · Fersengleiten mit Bildern und Video',videoId:'BqdLJZHcExQ'},
+ tilt:{url:'https://www.southtees.nhs.uk/resources/pelvic-tilt/',name:'South Tees NHS · Beckenkippen mit Bildern und Video',videoId:'v5St9Ig0ja4'},
+ kneeOpen:{url:'https://www.nhsfife.org/services/all-services/patient-advice/stage-two-exercises-for-your-tummy-muscles/',name:'NHS Fife · Bent Knee Fall Outs (Bilder / Video)',videoId:'CzhRMymgIvY'},
+ bridge:{url:'https://www.nhsfife.org/services/all-services/patient-advice/stage-two-exercises-for-your-tummy-muscles/',name:'NHS Fife · Bridge (Bilder / Video)',videoId:'gFnby_FWBXo'},
+ kneeRoll:{url:'https://www.southtees.nhs.uk/resources/knee-rolling/',name:'South Tees NHS · Knee rolling (Bilder / Video)',videoId:'PzqVO6Gx9Rk'},
+ brace:{url:'https://elht.nhs.uk/services/integrated-msk-pain-and-rheumatology-service/patient-information/exercises/spinal-exercises',name:'East Lancashire NHS · Video 9 Core Muscle Activation'},
+ butterfly:{url:'https://www.youtube.com/watch?v=8UahyWQ0J8M',name:'Orthomol · Liegender Schmetterling',videoId:'8UahyWQ0J8M',unverified:true}
+};
+function m525Label(r){if(!r)return 'Training abschließen';return mx4Moves[r.key].title+(r.side?' · '+(r.side==='right'?'RECHTS':'LINKS'):'');}
+function m525Guide(r){
+ const m=mx4Moves[r.key],g=M525_GUIDE[r.key]||[mx4Session?.mode==='seat'?'Stabil und bequem sitzen.':'Sichere Ausgangsposition einnehmen.',m.desc,'Ruhig bleiben, nur bekannte schmerzfreie Bewegungen ausführen.'];
+ if(!r.side&&M525_SIDES.has(r.key))return [g[0],g[1].replace('des vorgesehenen Beins','eines Beins').replace('Das vorgesehene Knie','Ein Knie').replace('Den vorgesehenen Fuß','Einen Fuß').replace('angegebene Bein','eine Bein').replace('angegebenen Seite','einer Seite')+' In diesem älteren Entwurf beide Seiten im Wechsel bewegen.',g[2]];
+ return g;
+}
+// Keep the previous rotation, but every genuinely unilateral exercise has two separate, equally timed sides.
+// A separate pause is inserted between sides; the preview and stored total include every timed section.
+function m525Expand(list){
+ const result=[];
+ for(const r of list){
+  if(r.seconds===40&&M525_SIDES.has(r.key)&&!r.side){
+   result.push({...r,side:'right'},{key:'break',seconds:20,sideChange:true},{...r,side:'left'});
+  }else result.push({...r});
+ }
+ return result;
+}
+const m525PlanPrior=m425PlanFor;
+m425PlanFor=function(s,h=[]){
+ const p=m525PlanPrior(s,h);
+ if(p.blocked||!['mobility','active'].includes(p.dailyKind)||!p.list?.length)return p;
+ const list=m525Expand(p.list),minutes=list.reduce((n,r)=>n+r.seconds,0)/60,originalMinutes=p.minutes;
+ return {...p,list,minutes,baseMinutes:originalMinutes,reason:p.reason+(minutes>originalMinutes?' Rechts und links jeweils separat; Zeitplan durch Seitenwechsel angepasst.':''),dose:{...p.dose,reason:p.dose.reason+(minutes>originalMinutes?' Die zusätzliche Seitenzeit ist keine automatische Belastungssteigerung. Bitte die gesamte angezeigte Dauer freigeben.':'')}};
+};
+const m525ProgressPrior=m454Dose;
+m454Dose=function(s,h,kind){
+ // New timed side intervals should not by themselves trigger the next progression stage.
+ const normalized=h.map(x=>x.type==='Daily Coach'&&Number.isFinite(x.mx4?.baseMinutes525)&&x.mx4.baseMinutes525>0?{...x,mx4:{...x.mx4,seconds:Math.min(x.mx4.seconds,x.mx4.baseMinutes525*60)}}:x);
+ return m525ProgressPrior(s,normalized,kind);
+};
+let m525Prep=null;
+function m525Here(){return page==='MX4'&&mx4Route==='Daily'&&m525Guided()&&!mx4FinishOpen&&mx4Session.index<mx4Session.list.length;}
+function m525CancelPrep(){if(m525Prep){clearTimeout(m525Prep.timer);m525Prep=null;}}
+// No instructions can finish or skip an exercise. The user explicitly makes the ready decision.
+function m525Authorize(){
+ const s=mx4Session,q=m41Snapshot();
+ if(!m525Here()||document.hidden||s.running)return false;
+ if(q.feedback||q.worse||['warning','pain','tired'].includes(q.condition)||(q.pain!==null&&q.pain>=4)||m450Phase(m450Read(),q.date).light||['avoid','done'].includes(m432DailyState(q,db.logs).kind)){alert('Heute keine zusätzliche Einheit fortsetzen. Dein Entwurf bleibt gespeichert.');return false;}
+ if(mx4Bike?.start||(vpActive&&timer)||armEnd>Date.now()||m41State?.running){alert('Bitte zuerst die andere laufende Einheit beenden.');return false;}
+ if(m425AuthorizedId!==s.id){if(!confirm('Training fortsetzen? Übungen und Dauer sind freigegeben und bereits verträglich; keine neuen Warnzeichen.'))return false;m425AuthorizedId=s.id;}
+ return true;
+}
+function m525StopGuide(){
+ m455Close();m464Stop();m469Stop(false);
+ try{window.speechSynthesis?.cancel()}catch{}
+ m425Ducking(false);
+}
+function m525Listen(explicit=false){
+ const r=mx4Session?.list?.[mx4Session.index];if(!m525Here()||!r||mx4Moves[r.key].rest)return;
+ if(mx4Session.running||m525Prep)mx4Pause();
+ if(m425MusicSource==='spotify'){if(explicit)alert('Spotify-Modus ist stumm. Die vollständige deutsche Anleitung steht auf dem Bildschirm.');return;}
+ m525StopGuide();m425MusicPause();
+ // Old recordings may ask the user to alternate sides, so never use them for a single-side interval.
+ if(!r.side&&!M525_SIDES.has(r.key)&&M464_TRACKS[r.key]){if(m469PlayClip(r.key,true))return;}
+ const g=m525Guide(r);
+ mx4Speak(m525Label(r)+'. Ausgangsposition: '+g[0]+'. Ausführung: '+g[1]+'. Wichtig: '+g[2]+'. Der Timer startet erst, wenn du bereit bist.',explicit);
+}
+function m525Announce(){if(m525Here()&&!mx4Moves[mx4Session.list[mx4Session.index].key].rest&&mx4VoiceOn&&m469Auto&&m425MusicSource!=='spotify')m525Listen();}
+function m525Begin(){
+ const s=mx4Session;if(!m525Here()||!s.left||s.running||document.hidden)return;
+ m525CancelPrep();m525StopGuide();s.running=true;s.deadline=Date.now()+s.left*1000;mx4LastTick=Date.now();
+ mx4WakeOn();mx4Store();mx4Chime(2);mx4Paint();
+ if(['builtin','files'].includes(m425MusicSource))m425MusicStart();
+}
+function m525PrepTick(){
+ if(!m525Prep)return;
+ const s=mx4Session;
+ if(!m525Here()||document.hidden||s.id!==m525Prep.id||s.index!==m525Prep.index){m525CancelPrep();mx4Paint();return;}
+ const left=Math.max(0,Math.ceil((m525Prep.until-Date.now())/1000));
+ if(!left){m525CancelPrep();if(m525Authorize())m525Begin();else mx4Paint();return;}
+ mx4Paint();m525Prep.timer=setTimeout(m525PrepTick,100);
+}
+const m525PlayPrior=mx4Play,m525TogglePrior=mx4Toggle,m525UpdatePrior=mx4Update,m525PausePrior=mx4Pause,m525NextPrior=mx4Next;
+mx4Play=function(){
+ if(!m525Guided())return m525PlayPrior();
+ if(!m525Authorize()||m525Prep||!mx4Session.left)return;
+ const s=mx4Session,r=s.list[s.index],rest=mx4Moves[r.key].rest;
+ m525StopGuide();
+ if(rest||s.left<r.seconds){m525Begin();return;}
+ // Five seconds to position yourself; the exercise clock visibly remains at its full value.
+ m425MusicPause();m525Prep={id:s.id,index:s.index,until:Date.now()+5000,timer:null};mx4AudioUnlock();mx4WakeOn();m525PrepTick();
+};
+mx4Toggle=function(){
+ if(!m525Guided())return m525TogglePrior();
+ if(m525Prep){mx4Pause();return;}if(mx4Session.running){mx4Pause();return;}
+ if(!mx4Session.left){mx4Next(true);return;}mx4Play();
+};
+mx4Pause=function(){
+ if(!m525Guided())return m525PausePrior();
+ m525CancelPrep();m525StopGuide();const out=m525PausePrior();m425MusicPause();mx4WakeOff();mx4Paint();return out;
+};
+mx4Next=function(complete=false){
+ if(!m525Guided())return m525NextPrior(complete);
+ m525CancelPrep();m525StopGuide();m425MusicPause();
+ const out=m525NextPrior(complete);
+ if(m525Here())mx4Paint();return out;
+};
+mx4Update=function(advance=true){
+ if(!m525Guided())return m525UpdatePrior(advance);
+ const s=mx4Session;if(!s.running)return;
+ if(document.hidden||!m525Here()){s.running=false;s.deadline=0;mx4Store();mx4WakeOff();mx4Paint();return;}
+ const left=Math.max(0,Math.ceil((s.deadline-Date.now())/1000)),used=Math.max(0,s.left-left);
+ s.left=left;s.elapsed=Math.min(s.total,s.elapsed+used);
+ if(used&&[3,2,1].includes(left))mx4Chime(1);
+ if(used)mx4Store();mx4Paint();
+ if(left===0){
+  s.running=false;s.deadline=0;mx4Store();if(!advance)return;
+  mx4Next(true);
+  if(m525Here()){
+   if(mx4Moves[s.list[s.index].key].rest){if(m525Authorize())m525Begin();}
+   else m525Announce(); // Never auto-start an exercise.
+  }
+ }
+};
+function m525Preview(){
+ if(!m525Here())return;const r=mx4Session.list[mx4Session.index];if(mx4Moves[r.key].rest)return;
+ mx4Pause();m525StopGuide();
+ // Keep the trusted image/video guidance separate from the timer. External clips are optional, not dependencies.
+ if(M525_SOURCES[r.key]){
+  const v=M525_SOURCES[r.key];
+  if(!v.videoId){window.open(v.url,'_blank','noopener,noreferrer');return;}
+  const overlay=document.createElement('section');overlay.id='m455Overlay';overlay.className='m455-overlay';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','Video ohne Trainingszeit');
+  const source='https://www.youtube-nocookie.com/embed/'+v.videoId+'?autoplay=0&playsinline=1&rel=0&hl=de';
+  overlay.innerHTML='<div class="m455-dialog"><header><div><small>VORSCHAU · TIMER STEHT</small><h2>'+esc(m525Label(r))+'</h2></div><button class="secondary" onclick="m455Close()" aria-label="Video schließen">✕</button></header><div class="m455-player"><iframe title="'+esc(v.name)+'" src="'+esc(source)+'" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p>Video in Ruhe ansehen. Die Übungszeit bleibt stehen, bis du es geschlossen hast und selbst bereit meldest. Nur die bereits freigegebene Bewegung übernehmen.</p><div class="m455-actions"><button class="m452-primary" onclick="m455Close()">Zurück zur Anleitung</button><a href="'+esc(v.url)+'" target="_blank" rel="noopener noreferrer">Wenn Video nicht lädt: Fachanleitung ↗</a></div></div>';
+  (document.fullscreenElement||document.body).append(overlay);m455Active=r.key;return;
+ }
+ if(M465_LOCAL[r.key]){m462Player(r.key);return;}
+ if(M524_FOOT_KEYS.includes(r.key)){const e=$('m525Local');if(e){e.hidden=!e.hidden;}return;}
+}
+function m525Media(r){
+ const k=r.key,v=M525_SOURCES[k],local=M465_LOCAL[k],foot=M524_FOOT_KEYS.includes(k);
+ if(mx4Moves[k].rest)return '<div class="m525-guide"><h3>Erholen und vorbereiten</h3><p>'+esc(mx4Moves[k].desc)+'</p><p>Die nächste Übung beginnt erst nach deinem Startsignal.</p></div>';
+ const [a,b,c]=m525Guide(r),side=r.side?(r.side==='right'?'Rechte Seite':'Linke Seite'):M525_ALTERNATING.has(k)?'Beide Richtungen / Seiten abwechselnd':'Beidseitig oder mittig';
+ // Explicitly describe and label the movement even when a provider clip fails.
+ return '<div class="m525-guide"><div class="m525-chip">'+esc(side)+'</div><h3>So geht die Übung</h3><div class="m525-step"><b>1 · Ausgangsposition</b><p>'+esc(a)+'</p></div><div class="m525-step"><b>2 · Bewegung</b><p>'+esc(b)+'</p></div><div class="m525-step"><b>3 · Darauf achten</b><p>'+esc(c)+'</p></div>'+m525Diagram(r)+(v||local||foot?'<button class="secondary" onclick="m525Preview()">'+(v?(v.videoId?'▶ Übungsvideo ansehen':'▶ Fachanleitung öffnen'):foot?'▶ Schematische Fußbewegung ansehen':'▶ Bewegungsanimation ansehen')+' · pausiert</button>':'<small>Kein passendes geprüftes Video eingebunden. Nutze die Anleitung nur, wenn du die Bewegung sicher kennst.</small>')+(v?'<small>'+esc(v.name)+(v.unverified?' · Beispiel, genaue Variante und Wiedergabe noch nicht geprüft.':' · Übungsbeschreibung geprüft; Wiedergabe auf deinem Gerät nicht geprüft.')+' Keine fremden Zeit- oder Wiederholungsvorgaben übernehmen.</small>':'')+(foot?'<div id="m525Local" hidden>'+m524Demo(k)+'</div>':'')+'<button class="secondary" onclick="m525Listen(true)">🔊 Anleitung anhören · pausiert</button><small>Bei unklarer Ausführung oder Beschwerden die Übung auslassen.</small></div>';
+}
+// Original, simplified two-position diagrams for the seven mat movements. They are explanatory, not clinical or video footage.
+function m525Diagram(r){
+ const k=r.key;if(!['heelSlide','kneeOpen','kneeRoll','tilt','brace','bridge','butterfly'].includes(k))return '';
+ const top=['kneeOpen','kneeRoll','butterfly'].includes(k);
+ function draw(end){
+  let body='',line=(p,q,stroke='#91aabd',w=12)=>'<path d="M'+p.join(' ')+' L'+q.join(' ')+'" stroke="'+stroke+'" stroke-width="'+w+'" stroke-linecap="round" fill="none"/>',circle=(x,y,n=14)=>'<circle cx="'+x+'" cy="'+y+'" r="'+n+'" fill="#d2b69e"/>';
+  const green='#64e0c3',gray='#7d9bac';
+  if(top){
+   body='<rect x="38" y="12" width="124" height="164" rx="14" fill="#192e43"/>'+circle(100,30,13)+line([100,50],[100,91],gray,29)+line([72,67],[56,100],gray,9)+line([128,67],[144,100],gray,9);
+   const shift=r.side==='left'?1:-1,dx=k==='butterfly'&&end?32:k==='kneeOpen'&&end?21:k==='kneeRoll'&&end?20:0;
+   let a=[82,114],b=[118,114],fa=[89,150],fb=[111,150];
+   if(k==='butterfly'){a[0]-=dx;b[0]+=dx;fa=[100,144];fb=[100,144];}
+   else if(k==='kneeOpen'){if(shift<0)a[0]-=dx;else b[0]+=dx;}
+   else if(k==='kneeRoll'){a[0]+=dx;b[0]+=dx;}
+   body+=line([90,92],a,shift<0||k!=='kneeOpen'?green:gray,13)+line(a,fa,shift<0||k!=='kneeOpen'?green:gray,10)+line([110,92],b,shift>0||k!=='kneeOpen'?green:gray,13)+line(b,fb,shift>0||k!=='kneeOpen'?green:gray,10);
+   if(k==='butterfly')body+='<rect x="35" y="112" width="34" height="19" rx="7" fill="#52697d"/><rect x="131" y="112" width="34" height="19" rx="7" fill="#52697d"/>';
+  }else{
+   const hip=[89,k==='bridge'&&end?101:130],knee=[133,k==='bridge'&&end?91:87],heel=[158,145],h=[35,131];
+   body='<path d="M12 154 H190" stroke="#718fa1" stroke-width="3"/>'+circle(...h,13)+line([48,135],hip,gray,21)+line([48,143],[84,145],gray,8);
+   body+=line(hip,knee,gray,13)+line(knee,heel,gray,10);
+   if(k==='heelSlide'){const q=end?[151,124]:[125,93],f=end?[184,145]:[152,145];body+=line(hip,q,green,12)+line(q,f,green,10)+'<path d="M144 164 H183 M177 160 l6 4 -6 4" stroke="'+green+'" stroke-width="2" fill="none"/>';}
+   else if(k==='bridge'){body+=line(hip,knee,green,13)+line(knee,heel,green,10);if(end)body+='<path d="M91 141 V111 m-5 5 5 -5 5 5" stroke="'+green+'" stroke-width="3" fill="none"/>';}
+   else if(k==='tilt'){body+='<path d="M78 123 '+(end?'Q88 139 103 131':'Q88 119 103 129')+'" stroke="'+green+'" stroke-width="6" fill="none"/>';}
+   else if(k==='brace'){body+='<ellipse cx="70" cy="127" rx="'+(end?9:14)+'" ry="7" fill="'+green+'"/>';}
+  }
+  return '<svg viewBox="0 0 200 178" role="img" aria-label="'+esc(end?'Bewegungsposition':'Ausgangsposition')+'">'+body+'</svg>';
+ }
+ return '<div class="m525-diagram"><figure>'+draw(false)+'<figcaption>Ausgangsposition</figcaption></figure><figure>'+draw(true)+'<figcaption>'+esc(k==='brace'?'Sanft anspannen':k==='tilt'?'Sanft kippen':k==='butterfly'?'Mit Kissen unterstützen':'Bewegung')+'</figcaption></figure></div><small>Schematisch · '+(top?'Draufsicht':'Seitenansicht')+' · keine maßstabsgetreue Traineraufnahme.</small>';
+}
+const m525StagePrior=mx4Stage,m525BodyPrior=m425StageBody,m525RefreshPrior=mx4Refresh,m525PaintPrior=mx4Paint;
+function m525Body(){
+ const s=mx4Session,r=s.list[s.index],m=mx4Moves[r.key],up=s.list.slice(s.index+1).find(x=>!mx4Moves[x.key].rest),workBefore=s.list.slice(0,s.index+1).filter(x=>!mx4Moves[x.key].rest).length,workTotal=s.list.filter(x=>!mx4Moves[x.key].rest).length;
+ return '<div class="m452-grid m525-grid"><div class="m452-media m525-media">'+m525Media(r)+'</div><aside class="m452-side m525-side"><small class="m452-section">'+(m.rest?'PAUSE / ABSCHLUSS':'ÜBUNG '+workBefore+' / '+workTotal)+'</small><h2 class="m452-title">'+esc(m525Label(r))+'</h2><div class="m525-status" id="mx4RunState" aria-live="polite"></div><div id="mx4Clock" class="m452-clock">'+mx4Fmt(s.left)+'</div><small id="m525PrepHint"></small>'+(r.side?'<p class="m525-sidehint">'+(r.side==='right'?'1. Seite · rechts':'2. Seite · links')+' · '+r.seconds+' Sek. nur für diese Seite</p>':!m.rest&&M525_ALTERNATING.has(r.key)?'<p>Beide Seiten im Wechsel innerhalb dieses Durchgangs.</p>':!m.rest&&M525_SIDES.has(r.key)?'<p>Gespeicherter älterer Ablauf: Seiten im Wechsel. Neue Einheiten erhalten jeweils 40 Sekunden pro Seite.</p>':'')+'<div class="m452-controls"><button id="mx4Play" class="m452-primary" onclick="mx4Toggle()">Bereit · starten</button><button class="secondary" onclick="m525Skip()">Überspringen</button><button class="secondary" onclick="mx4End()">Beenden &amp; speichern</button></div><div class="m452-next"><small>ALS NÄCHSTES</small><b>'+esc(up?m525Label(up):'Training abschließen')+'</b>'+(up?'<span>'+up.seconds+' Sekunden · erst nach deiner Bestätigung</span>':'')+'</div><small>Bei neuen Beschwerden oder Schwäche sofort stoppen.</small></aside></div>';
+}
+function m525Skip(){if(!m525Here())return;if(confirm('Diesen Abschnitt überspringen? Er zählt nicht als vollständig absolviert.')){mx4Next(false);if(m525Here())m525Announce();}}
+mx4Stage=function(){
+ if(!m525Guided()||mx4FinishOpen||mx4Session.index>=mx4Session.list.length)return m525StagePrior();
+ const s=mx4Session;return '<section id="mx4Studio" class="m452-shell m525-shell"><div class="m452-top"><div><div class="m452-brand">MOTIONX · GEFÜHRTES TRAINING</div><h2 class="m452-title">'+esc(s.name)+'</h2></div><button class="secondary" onclick="mx4Full()">⛶ Vollbild</button></div><div class="m452-top"><small>Erfasste Intervallzeit <b id="m425Elapsed">'+mx4Fmt(s.elapsed)+' / '+mx4Fmt(s.total)+'</b></small></div><div class="mx4track"><span id="mx4Progress" style="width:'+100*s.elapsed/s.total+'%"></span></div><div id="mx4StageBody">'+m525Body()+'</div><div class="m452-footer">'+m425HeartHTML(true)+'<details class="m425-soundbar"><summary>Musik &amp; Trainerstimme</summary>'+m425MusicHTML()+'</details></div></section>';
+};
+m425StageBody=function(){return m525Here()?m525Body():m525BodyPrior()};mx4StageBody=m425StageBody;
+mx4Refresh=function(){
+ if(!m525Here())return m525RefreshPrior();
+ const host=$('mx4StageBody');if(!host){render();return;}host.innerHTML=m525Body();mx4Paint();m425PaintHeart();
+};
+mx4Paint=function(){
+ m525PaintPrior();if(!m525Here())return;const s=mx4Session,r=s.list[s.index],rest=mx4Moves[r.key].rest,b=$('mx4Play'),st=$('mx4RunState'),hint=$('m525PrepHint');
+ const n=m525Prep?Math.max(1,Math.ceil((m525Prep.until-Date.now())/1000)):null;
+ if(b)b.textContent=n?'Vorbereitung abbrechen':s.running?'Ⅱ Pause':s.left===0?'Weiter':rest?'Pause / Abschluss starten':s.left<r.seconds?'▶ Übung fortsetzen':'▶ Bereit · '+r.seconds+' Sek. starten';
+ if(st){const message=n?'VORBEREITEN · '+n+' s':s.running?(rest?'PAUSE LÄUFT':'JETZT AUSFÜHREN'):rest?'Bereit / pausiert':s.left<r.seconds?'PAUSIERT':'ANLEITUNG · TIMER WARTET';if(st.textContent!==message)st.textContent=message;}
+ if(hint)hint.textContent=n?'Übungszeit beginnt erst nach der Vorbereitung.':s.running?'Im eigenen Rhythmus.':rest?'': 'In Ruhe lesen / ansehen. Starte erst, wenn du sicher bereit bist.';
+};
+// Preserve completed entries; a new guided session stores the base duration only for progression comparison.
+const m525SavePrior=mx4SaveLog;
+mx4SaveLog=function(type,metrics,note,date=today(),id=String(Date.now())){
+ if(type==='Daily Coach'&&m525Guided()&&Number.isFinite(mx4Session.baseMinutes525))metrics={...metrics,baseMinutes525:mx4Session.baseMinutes525};
+ return m525SavePrior(type,metrics,note,date,id);
+};
+const m525EndPrior=mx4EndPanel,m525SaveSessionPrior=mx4SaveSession;
+mx4EndPanel=function(){const html=m525EndPrior();return m525Guided()&&mx4Session.elapsed>0?html.replace('<div class="mx4buttons">','<label class="m452-check"><input type="checkbox" id="m525Participated"> Ich habe die erfassten Übungen tatsächlich mitgemacht.</label><div class="mx4buttons">'):html;};
+mx4SaveSession=function(){if(m525Guided()&&mx4Session.elapsed>0&&!$('m525Participated')?.checked)return alert('Bitte bestätige die tatsächliche Teilnahme.');return m525SaveSessionPrior();};
+const m525EndActionPrior=mx4End,m525ClearPrior=mx4Clear;
+mx4End=function(...a){m525CancelPrep();m525StopGuide();return m525EndActionPrior(...a);};mx4Clear=function(...a){m525CancelPrep();m525StopGuide();return m525ClearPrior(...a);};
+const m525SetupPrior=m456Setup;
+m456Setup=function(){
+ const html=m525SetupPrior();if(mx4Session||m425CurrentPlan().blocked)return html;
+ return html.replace('Auf der Matte · Videos wechseln automatisch, mit deutschem MotionX-Coach.','Erst Anleitung verstehen, dann bereit melden. Vor jeder neuen Übung folgt eine separate Vorbereitung von 5 Sekunden.')
+ .replace('Mit dem Start werden YouTube-Videos geladen. Originalton bleibt stumm. Bei Spotify separat bleiben auch MotionX-Ansagen stumm.','Keine automatische Videowiedergabe. Erklärungen und Videos laufen immer getrennt von der Übungszeit.')
+ .replace('Bei blockierten Videos pausiert die Übungszeit. Nur tatsächlich mitmachen, keine fremden Wiederholungszahlen übernehmen.','Die Übung beginnt erst nach deiner Bestätigung. Bei Spotify separat bleiben MotionX-Ansagen stumm.')
+ .replace('40 Sek. je Durchgang · 20 Sek. Wechselpause. Jede Zeile ist ein Durchgang.','40 Sek. je Durchgang · einseitige Übungen je 40 Sek. rechts und links · 20 Sek. Wechselpause.')
+ .replace('<div class="m456-startbox">','<div class="m456-startbox"><p class="m525-intro"><b>Neuer Trainingsablauf:</b> Erklärung und Video ohne Zeitdruck, 5 Sekunden Vorbereitung, dann volle Übungszeit. Einseitige Übungen erhalten getrennte Zeitfenster. Erklärung und Vorbereitung sind nicht in der geplanten Intervallzeit enthalten.</p>');
+};m41Coach=m456Setup;mx4Preview=m456Setup;
+// Existing draft timers keep their saved time plan; they gain the safe, manual-start flow.
+if(m525Guided()&&!mx4FinishOpen){mx4Session.running=false;mx4Session.deadline=0;mx4Store();}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&m525Guided())mx4Pause();});
+window.addEventListener('pagehide',()=>{if(m525Guided())mx4Pause();});
 
 render();
 // 5.2.1 Smart Remote: isolated transport, never writes training history.
@@ -3472,4 +3714,17 @@ const panel=document.createElement('div');panel.id='srPanel';panel.hidden=true;p
 .m437-stage:is(:fullscreen,.mx50-tv) .m438-tools button{font-size:clamp(10px,.85vw,16px);padding:5px 8px;min-height:0}
 .m437-stage:is(:fullscreen,.mx50-tv)[data-tv-mode="cinema"] .m438-tools{opacity:0;transition:opacity .2s}
 .m437-stage:is(:fullscreen,.mx50-tv)[data-tv-mode="cinema"] .m438-tools:is(:hover,:focus-within){opacity:1}
+</style><style id="m525-guided-css">
+.m525-guide{padding:18px;display:grid;gap:12px;width:100%;text-align:left;background:#13283c;border-radius:16px;color:#edf7fb}
+.m525-guide h3,.m525-guide p{margin:0}.m525-guide small{display:block;color:#b1c8d6;line-height:1.45}
+.m525-guide .m525-step{border-left:3px solid #6be2c1;padding:6px 12px;background:#ffffff09;border-radius:0 10px 10px 0}
+.m525-step b{display:block;color:#9be9dc;margin-bottom:4px}.m525-step p{line-height:1.45}
+.m525-chip{width:fit-content;background:#21495d;border-radius:9px;padding:7px 10px;font-weight:700;color:#aff2e0}
+.m525-diagram{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.m525-diagram figure{margin:0;min-width:0;background:#0d2032;border-radius:10px;padding:6px;text-align:center}.m525-diagram svg{width:100%;max-height:160px}.m525-diagram figcaption{font-size:12px;color:#c7e4f0}
+.m525-status{color:#8debd0;font-weight:800;letter-spacing:.035em;font-size:clamp(15px,2.1vw,22px);min-height:1.5em}
+.m525-sidehint{background:#1b554e;border:1px solid #6be2c1;border-radius:10px;padding:10px;font-weight:700}
+.m525-intro{padding:9px;background:#194b48;border-radius:10px;color:#e8fff8}
+.m525-media{min-width:0;align-items:flex-start!important}.m525-guide button{width:100%;min-height:46px}.m525-side button{min-height:46px}.m525-guide [hidden]{display:none!important}
+.m525-shell .m452-clock{font-variant-numeric:tabular-nums}
+@media(max-width:700px){.m525-grid{display:flex!important;flex-direction:column;gap:12px}.m525-side,.m525-media{width:100%;box-sizing:border-box}.m525-guide{padding:12px}.m525-diagram svg{max-height:130px}}
 </style></html>
