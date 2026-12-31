@@ -1,4 +1,4 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>MotionX 5.2.13</title><style>
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-capable" content="yes"><title>MotionX 5.2.14</title><style>
 .m468-strip{border:1px solid #ffffff22;background:#152c3b;border-radius:13px;padding:12px;margin:12px 0;display:grid;gap:8px}.m468-strip h3{margin:0}.m468-row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #ffffff18;padding:7px 0}.m468-row span{text-align:right;white-space:nowrap;font-size:.88em}.m468-grid{display:grid;gap:8px;margin:10px 0}.m468-grid article{display:grid;gap:5px;background:#152c3b;border:1px solid #ffffff20;border-radius:10px;padding:12px}.m468-strip small{line-height:1.4}@media(max-width:360px){.m468-row{align-items:flex-start;flex-direction:column}.m468-row span{text-align:left}}
 
  .m467{display:grid;gap:12px}.m467 h3,.m467 h4,.m467 p{margin:0}.m467 h4{font-size:1.04em}.m467-toggle{display:flex;gap:8px}.m467-toggle button{flex:1}.m467-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.m467-metrics>div{background:#152c3b;border:1px solid #ffffff22;border-radius:12px;padding:10px 7px;display:grid;gap:6px;min-width:0;overflow-wrap:anywhere}.m467-metrics b{font-size:1.05em}.m467-fold{border-top:1px solid #ffffff22;padding:12px 0}.m467-fold summary{font-weight:700;cursor:pointer}.m467-fold p{margin:10px 0}.m467-tablewrap{overflow-x:auto;margin:8px 0}.m467-table{width:100%;border-collapse:collapse;font-size:.86em;table-layout:fixed}.m467-table th,.m467-table td{padding:9px 5px;text-align:right;border-bottom:1px solid #ffffff18;overflow-wrap:break-word}.m467-table th:first-child{width:46%;text-align:left}.m467-scores th:first-child{width:28%}.m467-table thead th{color:#aac0d1}.m467-score{display:grid;gap:4px}.m467-track{height:5px;border-radius:3px;background:#ffffff20;overflow:hidden}.m467-track span{height:100%;display:block;background:#9ce8cb}.m467-missing{opacity:.6}.m467-ref{display:grid;gap:5px;padding:12px 0;border-bottom:1px solid #ffffff20}.m467 small,.m467 p{line-height:1.45} @media(max-width:360px){.m467-metrics{grid-template-columns:1fr}.m467-table{font-size:.77em}}
@@ -249,7 +249,7 @@ body.m427-daily .m426-player{border-radius:14px;background:#172534;border-color:
 .m524-demo{width:100%;box-sizing:border-box;border-radius:20px;background:linear-gradient(145deg,#19374b,#12232e);border:1px solid #6f9db04d;padding:16px;display:grid;gap:8px;align-content:center;color:#e9f4f9;overflow:hidden}.m524-demohead{display:grid;gap:3px}.m524-demohead small{font-weight:800;letter-spacing:.1em;color:#8cf1ca;font-size:.73rem}.m524-demohead strong{font-size:clamp(1.05rem,3vw,1.8rem)}.m524-demohead span,.m524-demo>small{color:#aecbd8}.m524-demo svg{display:block;width:100%;max-height:360px}.m524-motion{transform-box:view-box;transform-origin:var(--pivot-x) var(--pivot-y);animation: m524-lift 4s ease-in-out infinite}.m524-heel{animation-name:m524-heel}.m524-pump{animation-name:m524-pump}.m524-outer{transform-origin:180px 125px;animation-name:m524-outer}@keyframes m524-lift{0%,100%{transform:rotate(0)}50%{transform:rotate(-13deg)}}@keyframes m524-heel{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}@keyframes m524-pump{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(11deg)}}@keyframes m524-outer{0%,100%{transform:rotate(0)}50%{transform:rotate(9deg)}}.m524-library{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:12px 0}.m524-library article{border:1px solid #ffffff20;border-radius:15px;padding:10px}.m524-library p{font-size:.92rem}.m524-card details{margin:12px 0}.m524-card button{margin-top:12px}@media(prefers-reduced-motion:reduce){.m524-motion{animation:none}}
 
 .m530-prep{scroll-margin-top:16px;margin-top:20px;padding:clamp(14px,2.1vw,24px);background:#10284066;border:1px solid #97c3ed66;border-radius:16px;outline:none}.m530-prep:focus{border-color:#a6e8df;box-shadow:0 0 0 2px #a6e8df55}.m530-prep h3{margin-top:0}.m530-prep .m530-start{width:100%;margin:16px 0 0;padding:14px;font-weight:800}.m530-prep .warn{margin-top:14px}
-</style><main><small>PERSÖNLICHES TRAINING · V5.2.13</small><h1>MotionX</h1><p>Stronger every day · Trainieren &amp; regenerieren</p><div id="screen"></div></main><div id="liveDock" hidden></div><nav id="nav"></nav><script>
+</style><main><small>PERSÖNLICHES TRAINING · V5.2.14</small><h1>MotionX</h1><p>Stronger every day · Trainieren &amp; regenerieren</p><div id="screen"></div></main><div id="liveDock" hidden></div><nav id="nav"></nav><script>
 const $=id=>document.getElementById(id), key='moveiq_v1';let db;try{db=JSON.parse(localStorage.getItem(key))||{}}catch{db={}};db.logs=Array.isArray(db.logs)?db.logs:[];const save=()=>{try{localStorage.setItem(key,JSON.stringify(db));cloudCapture();setTimeout(cloudSync,0);return true}catch{alert('Speichern fehlgeschlagen. Bitte exportieren.');return false}};const days=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'], types=['Regeneration','Fitnessstudio','VP300 – Rücken','Fitnessstudio','VP300 + Rehasport','Fitnessstudio','VP300 – Beinstabilität'];const areas=['Ischias','Unterer Rücken','Hüfte / Becken','Wadenbeinköpfchen rechts'];const defaults=areas.map((name,i)=>({id:'p'+i,name,active:true}));
 const configId='2600000000000';
 function validAreas(a){return Array.isArray(a)&&a.length<=40&&a.every(x=>x&&/^[a-zA-Z0-9_-]+$/.test(x.id)&&typeof x.name==='string'&&x.name.trim().length>0&&x.name.length<=80&&typeof x.active==='boolean')&&new Set(a.map(x=>x.id)).size===a.length;}
@@ -612,7 +612,7 @@ function mx4VideoLoad(i){let v=mx4Videos[i];if(!v)return;mx4VideoSelected=v;let 
 function mx4VideoSave(){if(mx4SaveBusy||!mx4VideoSelected)return;try{let m=mx4Value('mx4VideoMin',1,120),feel=$('mx4VideoFeel').value||'';if(mx4SaveLog('Daily Coach',{seconds:m*60,status:$('mx4VideoStatus')?.value==='vollständig'?'vollständig':'teilweise',feel,source:'video',video:mx4VideoSelected.id},mx4VideoSelected.name+' · '+m+' min'+(feel?' · '+feel:''))){mx4VideoSelected=null;go('Heute')}}catch(e){alert(e.message)}}
 function mx4Render(){let html='<div class="mx4buttons"><button class="secondary" onclick="go(\'Heute\')">← Übersicht</button></div>';if(mx4Route==='Daily')html+=mx4Session?mx4Stage():mx4Preview();else if(mx4Route==='Video')html+=mx4VideoPanel();else if(mx4Route==='Goal')html+=mx4Goal();else if(mx4Route==='BikeTimer')html+=mx4BikePanel();else html+=mx4Activity(mx4Route);$('screen').innerHTML=html;mx4AttachMusic();mx4FillVoices();mx4Paint();mx4BikePaint()}
 try{let x=JSON.parse(localStorage.getItem(MX4_DRAFT));if(x&&Array.isArray(x.list)&&x.list.length&&x.list.every(r=>mx4Moves[r.key]&&Number.isInteger(r.seconds)&&r.seconds>0)&&Number.isInteger(x.index)&&x.index>=0&&x.index<=x.list.length&&!x.test&&!db.logs.some(l=>l.id===x.id)){mx4Session=x;x.running=false;x.deadline=0;mx4FinishOpen=x.index>=x.list.length||x.finishOpen===true;mx4Store()}}catch{}
-const mx4OldRender=render;render=function(){mx4OldRender();if(page==='Heute')$('screen').insertAdjacentHTML('afterbegin',mx4Home());if(page==='MX4'){mx4Render();let nav=$('nav').querySelectorAll('button');nav[1]?.classList.add('active')}if(page==='Verlauf')$('screen').insertAdjacentHTML('beforeend',mx4History());if(page==='Einstellungen')$('screen').insertAdjacentHTML('afterbegin','<section class="card mx4panel"><h3>MotionX 5.2.13</h3><p>STRONGER EVERY DAY · Automatischer Tagesplan und geführtes Mitmachtraining. Bestehende Trainingsdaten und Synchronisierung bleiben im bisherigen Speicher.</p><button class="secondary" onclick="checkUpdate()">Update prüfen</button></section>');};
+const mx4OldRender=render;render=function(){mx4OldRender();if(page==='Heute')$('screen').insertAdjacentHTML('afterbegin',mx4Home());if(page==='MX4'){mx4Render();let nav=$('nav').querySelectorAll('button');nav[1]?.classList.add('active')}if(page==='Verlauf')$('screen').insertAdjacentHTML('beforeend',mx4History());if(page==='Einstellungen')$('screen').insertAdjacentHTML('afterbegin','<section class="card mx4panel"><h3>MotionX 5.2.14</h3><p>STRONGER EVERY DAY · Automatischer Tagesplan und geführtes Mitmachtraining. Bestehende Trainingsdaten und Synchronisierung bleiben im bisherigen Speicher.</p><button class="secondary" onclick="checkUpdate()">Update prüfen</button></section>');};
 const mx4OldGo=go;go=function(p){if(page==='MX4'&&p!=='MX4'){if(mx4Route==='BikeTimer')m437Leave();if(mx4Session?.running)mx4Pause();if(mx4MusicEl&&!mx4MusicEl.paused)mx4MusicEl.pause();if(mx4Bike?.start){mx4Bike.ms=mx4BikeElapsed();mx4Bike.start=0;mx4BikeStore()}}if(document.fullscreenElement&&p!=='MX4')document.exitFullscreen?.().catch(()=>{});mx4OldGo(p)};
 function mx4DockHTML(){let s;try{s=mx4Session}catch{return ''}if(!s||(page==='MX4'&&mx4Route==='Daily'))return '';return `<div><b>Daily Coach · <span id="mx4DockTime">${mx4Fmt(s.left)}</span></b> <button onclick="mx4Open('Daily')">Fortsetzen</button></div>`;}
 setInterval(()=>{mx4Update();mx4BikePaint()},200);setInterval(()=>{if(mx4Bike?.start)mx4BikeStore()},1000);
@@ -951,7 +951,7 @@ function m429WeekRow(date,r,s,i){
  }
  return `<div class="m41-planline">${label}<span class="m41-pill ${r.status.includes('Erledigt')?'done':''}">${esc(i===0&&r.status==='Offen'?'Heute eingeplant':r.status)}</span>${i===0&&['Offen','Teiltraining','Optional'].includes(r.status)?`<button class="secondary" onclick="m430OpenRow('${r.route}')">Öffnen</button>`:''}</div>`;
 }
-function m421Week(){let s=m41Snapshot();return `<section class="m41-card"><div class="m41-kicker">GESAMTPLAN · 5.2.13</div><h3>Heute, morgen und die Woche</h3><p class="m432-planstatus">${s.scheduled.length?`${s.scheduled.filter(x=>x.status==='done').length} von ${s.scheduled.length} geplanten Einheiten absolviert${s.scheduled.some(x=>x.status==='paused')?' · '+s.scheduled.filter(x=>x.status==='paused').length+' bewusst pausiert':''}`:'Heute keine Pflicht-Einheit'}${s.scheduled.length&&s.scheduled.every(x=>x.status!=='open')?' · ✓ Tagesplan abgeschlossen':''}</p>${[0,1,2,3,4,5,6].map(i=>{let date=dateOffset(i);return `<h3>${i===0?'Heute':i===1?'Morgen':esc(germanDate(date))}</h3>`+m421Rows(date,s).map(r=>m429WeekRow(date,r,s,i)).join('')}).join('')}<p class="m41-mini">${m430StudioOn()?'Vorschau mit Studiotagen und ergänzenden Einheiten.':'Heimtrainingsmodus: Studiotage werden nicht eingeplant.'} Wandern: maximal 10 km, lockeres Tempo (ca. 4 km/h), flache Strecke; bei Fußheberschwäche sofort abbrechen und ärztlich abklären. Daily Performance startet das geführte Heimtraining. Die Auswahl wird an Tagesform, Verlauf und Belastung angepasst; keine automatische Intensitätssteigerung ohne Freigabe.</p></section>`}
+function m421Week(){let s=m41Snapshot();return `<section class="m41-card"><div class="m41-kicker">GESAMTPLAN · 5.2.14</div><h3>Heute, morgen und die Woche</h3><p class="m432-planstatus">${s.scheduled.length?`${s.scheduled.filter(x=>x.status==='done').length} von ${s.scheduled.length} geplanten Einheiten absolviert${s.scheduled.some(x=>x.status==='paused')?' · '+s.scheduled.filter(x=>x.status==='paused').length+' bewusst pausiert':''}`:'Heute keine Pflicht-Einheit'}${s.scheduled.length&&s.scheduled.every(x=>x.status!=='open')?' · ✓ Tagesplan abgeschlossen':''}</p>${[0,1,2,3,4,5,6].map(i=>{let date=dateOffset(i);return `<h3>${i===0?'Heute':i===1?'Morgen':esc(germanDate(date))}</h3>`+m421Rows(date,s).map(r=>m429WeekRow(date,r,s,i)).join('')}).join('')}<p class="m41-mini">${m430StudioOn()?'Vorschau mit Studiotagen und ergänzenden Einheiten.':'Heimtrainingsmodus: Studiotage werden nicht eingeplant.'} Wandern: maximal 10 km, lockeres Tempo (ca. 4 km/h), flache Strecke; bei Fußheberschwäche sofort abbrechen und ärztlich abklären. Daily Performance startet das geführte Heimtraining. Die Auswahl wird an Tagesform, Verlauf und Belastung angepasst; keine automatische Intensitätssteigerung ohne Freigabe.</p></section>`}
 m42Week=m421Week;
 let m421Device=null,m421Char=null,m421Pulse=null,m421Last=0,m421Samples=[],m421Speech=0;
 function m421Paint(){let el=$('m421Pulse');if(!el)return;let fresh=m421Pulse!==null&&Date.now()-m421Last<6000;el.textContent=fresh?m421Pulse+' bpm':'—';let msg=!fresh?'Keine aktuellen Sensordaten':m421Pulse>115?'Widerstand oder Tempo reduzieren':m421Pulse<100?'Locker weiterfahren':'Im Orientierungsbereich';$('m421Status').textContent=msg;if(fresh&&mx4Bike?.start&&Date.now()-m421Speech>45000&&m421Pulse>115){m421Speech=Date.now();if('speechSynthesis' in window){let u=new SpeechSynthesisUtterance('Bitte etwas langsamer fahren oder den Widerstand reduzieren.');u.lang='de-DE';speechSynthesis.speak(u)}}}
@@ -1197,7 +1197,7 @@ function m432DailyBadge(state){return `<span class="m432-badge m432-${esc(state.
 function m425PlanFor(s,history=[]){let ds=m432DailyState(s,history);if(['avoid','done'].includes(ds.kind))return {blocked:true,name:ds.kind==='done'?'Daily Performance erledigt':'Daily Performance · nicht empfohlen',reason:ds.reason,list:[],minutes:0,dailyStatus:ds};let blocked=s.feedback||s.worse||['warning','pain'].includes(s.condition)||(s.pain!==null&&s.pain>=4);if(blocked)return {blocked:true,name:'Belastung prüfen',reason:'Beschwerden oder Warnzeichen erfasst. Kein neues Daily-Training starten, bis dies geklärt ist.',list:[],minutes:0};if(!s.condition)return {blocked:true,name:'Tagesform fehlt',reason:'Bitte zuerst die aktuelle Tagesform angeben.',list:[],minutes:0,dailyStatus:ds};if(history.some(x=>x.type==='Daily Coach'&&x.date===s.date&&x.mx4?.status==='vollständig'))return {blocked:true,name:'Daily Performance erledigt',reason:'Diese Einheit wurde heute bereits vollständig gespeichert.',list:[],minutes:0};let load=s.scheduled.some(x=>x.status==='done'&&x.idx!==-1)||s.extras.length>0||history.some(x=>x.date===s.date&&x.type==='Fitnessstudio'&&x.studioStatus!=='skipped'),tired=s.condition==='tired';let previous=history.filter(x=>x.type==='Daily Coach'&&x.date<s.date).sort((a,b)=>b.date.localeCompare(a.date)||Number(b.id)-Number(a.id))[0];let mode=tired||load?'seat':s.d%3===0?'floor':s.d%3===1?'stand':'seat';if(!tired&&!load&&previous?.mx4?.dailyMode===mode)mode=mode==='seat'?'floor':mode==='floor'?'stand':'seat';let minutes=tired?6:load?8:10,base=mode==='seat'?['march','heel','side','chest','posture']:mode==='stand'?['shift','squat','shift']:['tilt','bridge'];let start=mode==='seat'?'calm':mode==='stand'?'warm':'tilt';let list=[{key:start,seconds:60}];for(let i=0;i<minutes-2;i++){list.push({key:base[i%base.length],seconds:tired?30:40},{key:'break',seconds:tired?30:20})}list.push({key:'finish',seconds:60});return {blocked:false,mode,name:mode==='seat'?'Mobilität & Koordination':mode==='stand'?'Stand & Stabilität':'Rumpf & Becken',reason:tired?'Kürzere Einheit im Sitzen.':load?'Ergänzung zur bereits erfassten Belastung.': 'Abwechslungsreicher Bewegungsablauf aus bekannten Übungen.',list,minutes,dailyStatus:ds};}
 function m425CurrentPlan(){return m425PlanFor(m41Snapshot(),db.logs)}
 function m425Position(mode){return mode==='seat'?'Stabiler Stuhl ohne Rollen':mode==='floor'?'Bequem in Rückenlage auf der Matte': 'Fester Boden mit stabiler Abstützmöglichkeit';}
-function m425Start(){if(mx4Session){mx4Open('Daily');return}const p=m425CurrentPlan();if(p.blocked){alert(p.reason);return}if(!$('m425Ready')?.checked||!$('m425Clearance')?.checked){alert('Bitte Sicherheitscheck und therapeutische Freigabe für diese Übungen und Dauer bestätigen.');return}if(m423Blocked())return;m425Plan=p;m425MusicUserPaused=false;mx4Session={id:String(Date.now()),date:today(),name:p.name,mode:p.mode,dailyMode:p.mode,dailyKind:p.dailyKind,focus:p.focus,routineId:p.routineId,planMinutes:p.minutes,baseMinutes525:p.baseMinutes??p.minutes,list:p.list,index:0,left:p.list[0].seconds,total:p.list.reduce((a,x)=>a+x.seconds,0),elapsed:0,completed:0,skips:0,running:false,deadline:0,test:false,heart:{n:0,sum:0,max:null},version:'5.2.13'};m425AuthorizedId=mx4Session.id;mx4FinishOpen=false;mx4Store();mx4AudioUnlock();mx4Route='Daily';go('MX4');if(m525Guided()){m525Announce();mx4Paint();}else{m425MusicStart();mx4Play();}}
+function m425Start(){if(mx4Session){mx4Open('Daily');return}const p=m425CurrentPlan();if(p.blocked){alert(p.reason);return}if(!$('m425Ready')?.checked||!$('m425Clearance')?.checked){alert('Bitte Sicherheitscheck und therapeutische Freigabe für diese Übungen und Dauer bestätigen.');return}if(m423Blocked())return;m425Plan=p;m425MusicUserPaused=false;mx4Session={id:String(Date.now()),date:today(),name:p.name,mode:p.mode,dailyMode:p.mode,dailyKind:p.dailyKind,focus:p.focus,routineId:p.routineId,planMinutes:p.minutes,baseMinutes525:p.baseMinutes??p.minutes,list:p.list,index:0,left:p.list[0].seconds,total:p.list.reduce((a,x)=>a+x.seconds,0),elapsed:0,completed:0,skips:0,running:false,deadline:0,test:false,heart:{n:0,sum:0,max:null},version:'5.2.14'};m425AuthorizedId=mx4Session.id;mx4FinishOpen=false;mx4Store();mx4AudioUnlock();mx4Route='Daily';go('MX4');if(m525Guided()){m525Announce();mx4Paint();}else{m425MusicStart();mx4Play();}}
 function m425Chooser(){const snap=m41Snapshot(),p=m425CurrentPlan();return `<section class="card m425-setup"><div class="mx4kicker">DAILY PERFORMANCE</div><h2>${esc(p.name)}</h2>${m432DailyBadge(p.dailyStatus||m432DailyState(snap,db.logs))}<p>${esc(p.reason)}</p>${mx4Session?'<button class="mx4primary" onclick="mx4Open(\'Daily\')">Training fortsetzen</button>':p.blocked?'':`<div class="m425-total"><b>${p.minutes} min</b><span>${esc(m425Position(p.mode))}</span></div><div class="m425-steps">${[...new Set(p.list.filter(x=>!mx4Moves[x.key].rest).map(x=>x.key))].map(k=>`<div><b>${esc(mx4Moves[k].title)}</b><small>${esc(mx4Moves[k].desc)}</small></div>`).join('')}</div>${mx4Safety()}<label><input id="m425Ready" type="checkbox"> Aktuell keine neue Schwäche, Taubheit, unsicherer Gang oder zunehmenden Beschwerden.</label><label><input id="m425Clearance" type="checkbox"> Die angezeigten Übungen und der Umfang sind für mich therapeutisch freigegeben und bereits verträglich; keine zusätzliche Belastungssteigerung.</label><button class="mx4primary m425-start" onclick="m425Start()">▶ Training starten</button>`}<p class="mx4small">Bekannte Übungen mit Text, Übungsbild, Countdown und Trainerstimme. Kein Hanteltraining, keine Wanderclips.</p></section>${m41CheckPanel(snap)}<section class="card m425-setup"><h3>Brustgurt</h3>${m425HeartHTML(true)}</section><section class="card m425-setup">${m425MusicHTML()}</section>`}
 function m425HeartHTML(setup=false){return `<div class="m425-hr"><div><small>LIVE-PULS</small><strong id="m425Pulse">—</strong><span> bpm</span></div><div><p id="m425HRStatus">${esc(m424HRStatus)}</p>${setup?'<button class="secondary" onclick="m424ConnectHR()">Brustgurt verbinden</button><button class="secondary" onclick="m424DisconnectHR()">Trennen</button>':''}</div></div>`}
 function m425PaintHeart(){let e=$('m425Pulse');if(!e)return;let n=m424Fresh('pulse');e.textContent=n===null?'—':String(n);let st=$('m425HRStatus');if(st)st.textContent=n===null?m424HRStatus+' · keine aktuellen Messwerte':m424HRStatus;}
@@ -1373,7 +1373,7 @@ render();
 setTimeout(cloudSync,0);setInterval(()=>{if(!document.hidden)cloudSync()},60000);window.addEventListener("online",cloudSync);window.addEventListener("pageshow",cloudSync);document.addEventListener("visibilitychange",()=>{if(!document.hidden)cloudSync()});
 const m423Render=render;render=function(){m423Render();if(page==='Einstellungen')$('screen').insertAdjacentHTML('beforeend',m430ModeControl()+m428ArmControl());if(page==='Einstellungen')$('screen').insertAdjacentHTML('beforeend',`<section class="card"><h3>Trainingsstatus reparieren</h3><p>Nur offene Entwürfe zurücksetzen. Gespeicherte Einheiten bleiben erhalten.</p><button class="secondary" onclick="m423Reset()">Offene Trainingsentwürfe zurücksetzen</button></section>`);};
 const m432PriorPlay=mx4Play;mx4Play=function(){if(mx4Session&&!mx4Session.test&&!mx4Session.running){let ds=m432DailyState(m41Snapshot(),db.logs);if(['avoid','done'].includes(ds.kind)){alert(ds.reason+' Ein offener Entwurf bleibt erhalten.');return;}}return m432PriorPlay();};
-var m423Ready=true;const motionVersion='5.2.13';let updateChecking=false;async function checkUpdate(){if(updateChecking||!/^https?:$/.test(location.protocol))return;updateChecking=true;try{let u=new URL(location.href);u.searchParams.set('_check',Date.now());let r=await fetch(u.href,{cache:'no-store'});if(!r.ok)return;let t=await r.text();let m=t.match(/<title>MotionX ([0-9.]+)<\/title>/);if(m&&m[1]!==motionVersion&&!$('updateNotice')){let n=document.createElement('div');n.id='updateNotice';n.textContent='Neue Version '+m[1]+' verfügbar. ';let b=document.createElement('button');b.textContent='Aktualisieren';b.onclick=()=>{if((vpActive&&timer)||mx4Session?.running||mx4Bike?.start||armEnd>Date.now()||m41State?.running){alert('Bitte Training zuerst verlassen oder abschließen.');return}let v=new URL(location.href);v.searchParams.delete('_check');v.searchParams.set('v',m[1]);v.searchParams.set('_reload',Date.now());location.href=v.href};n.append(b);let c=document.createElement('button');c.textContent='Später';c.onclick=()=>n.remove();n.append(c);document.body.append(n)}}catch{}finally{updateChecking=false}}document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});window.addEventListener('pageshow',checkUpdate);setInterval(()=>{if(!document.hidden)checkUpdate()},300000);
+var m423Ready=true;const motionVersion='5.2.14';let updateChecking=false;async function checkUpdate(){if(updateChecking||!/^https?:$/.test(location.protocol))return;updateChecking=true;try{let u=new URL(location.href);u.searchParams.set('_check',Date.now());let r=await fetch(u.href,{cache:'no-store'});if(!r.ok)return;let t=await r.text();let m=t.match(/<title>MotionX ([0-9.]+)<\/title>/);if(m&&m[1]!==motionVersion&&!$('updateNotice')){let n=document.createElement('div');n.id='updateNotice';n.textContent='Neue Version '+m[1]+' verfügbar. ';let b=document.createElement('button');b.textContent='Aktualisieren';b.onclick=()=>{if((vpActive&&timer)||mx4Session?.running||mx4Bike?.start||armEnd>Date.now()||m41State?.running){alert('Bitte Training zuerst verlassen oder abschließen.');return}let v=new URL(location.href);v.searchParams.delete('_check');v.searchParams.set('v',m[1]);v.searchParams.set('_reload',Date.now());location.href=v.href};n.append(b);let c=document.createElement('button');c.textContent='Später';c.onclick=()=>n.remove();n.append(c);document.body.append(n)}}catch{}finally{updateChecking=false}}document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});window.addEventListener('pageshow',checkUpdate);setInterval(()=>{if(!document.hidden)checkUpdate()},300000);
 var m439Message='WeightIQ · noch nicht abgerufen',m439Busy=false,m439Last=0,m439Owner=null;
 function m439Enabled(){return localStorage.getItem('motionx_weight_auto')!=='off'}
 function m439Status(t){m439Message=t;let e=$('m439Status');if(e)e.textContent=t;}
@@ -1516,7 +1516,7 @@ function m440MetricRows(a,b){
 function m440Text(data=m440Data()){
  let {range,current:a,prior:b}=data,review=m440Review(a);
  const value=(n,unit)=>n===null?'nicht erfasst':m440Fmt(n)+unit;
- let l=['MOTIONX · WOCHENBERICHT · 5.2.13',germanDate(range.start)+' bis '+germanDate(range.through)+(range.partial?' (laufende Woche, '+range.days+' von 7 Tagen)':''),'Vergleichszeitraum: '+germanDate(range.priorStart)+' bis '+germanDate(range.priorEnd)+' (gleiche Anzahl Wochentage)','', 'TRAININGSÜBERBLICK (nur gespeicherte Daten)'];
+ let l=['MOTIONX · WOCHENBERICHT · 5.2.14',germanDate(range.start)+' bis '+germanDate(range.through)+(range.partial?' (laufende Woche, '+range.days+' von 7 Tagen)':''),'Vergleichszeitraum: '+germanDate(range.priorStart)+' bis '+germanDate(range.priorEnd)+' (gleiche Anzahl Wochentage)','', 'TRAININGSÜBERBLICK (nur gespeicherte Daten)'];
  for(let [label,v,p,unit] of m440MetricRows(a,b))l.push(label+': '+value(v,unit)+' | Vorwoche: '+value(p,unit));
  l.push('Einheiten bewusst pausiert: '+a.paused,'Einheiten ohne erfasste Dauer: '+a.unknownTime+' (keine Minuten geschätzt)','', 'TRAININGSARTEN');
  for(const [name,v] of Object.entries(a.byType))if(v.entries.length)l.push(name+': '+v.full+' vollständig, '+v.partial+' teilweise, '+v.paused+' pausiert'+(v.timed?' · '+m440Fmt(v.seconds/60)+' min erfasst':'')+(v.unknownTime?' · '+v.unknownTime+' ohne Zeitangabe':''));
@@ -3093,7 +3093,7 @@ render=function(){m467RenderPrior();if(page==='Verlauf'&&!$('m467Progress'))$('s
 // Broad movement areas, not isolated muscle activation or measured muscular load.
 const M468_AREAS=Object.freeze({back:'Rücken & Rumpf',hip:'Hüfte & Becken',legs:'Beine & Füße',upper:'Schultern, Brust & Nacken',calm:'Haltung & Atmung'});
 const M468_KEYS=Object.freeze({tilt:'back',kneeRoll:'back',brace:'back',heelSlide:'legs',kneeOpen:'hip',butterfly:'hip',bridge:'hip',calm:'calm',shoulders:'upper',posture:'back',look:'upper',breath:'calm',march:'legs',heel:'legs',side:'hip',chest:'upper',lean:'back',rhythm:'legs',shift:'legs',squat:'legs',footPump524:'legs',footLift524:'legs',footHeel524:'legs',footOuter524:'legs'});
-function m468Eligible(s){return !!(s&&!s.test&&['4.6.8','4.7.0','5.2.1','5.2.2','5.2.3','5.2.4','5.2.5','5.2.6','5.2.7','5.2.8','5.2.9','5.2.10','5.2.11','5.2.12','5.2.13'].includes(s.version)&&['mobility','active'].includes(s.dailyKind)&&Array.isArray(s.list));}
+function m468Eligible(s){return !!(s&&!s.test&&['4.6.8','4.7.0','5.2.1','5.2.2','5.2.3','5.2.4','5.2.5','5.2.6','5.2.7','5.2.8','5.2.9','5.2.10','5.2.11','5.2.12','5.2.13','5.2.14'].includes(s.version)&&['mobility','active'].includes(s.dailyKind)&&Array.isArray(s.list));}
 function m468Finished(s){
  if(!m468Eligible(s)||!Array.isArray(s.completedMoves468))return [];
  const map=new Map();
@@ -4467,6 +4467,126 @@ m429WeekRow=function(date,r,s,i){
  if(r.route!=='Bike'||!r.bikeRecorded)return m533WeekRowPrior(date,r,s,i);
  const label='<div><b>'+esc(r.name)+'</b><small>'+esc(r.bikeDetail)+'</small></div>';
  return '<div class="m41-planline">'+label+'<span class="m41-pill '+(r.status.includes('Erledigt')?'done':'')+'">'+esc(r.status)+'</span>'+(i===0&&['Offen','Teiltraining','Optional'].includes(r.status)?'<button class="secondary" onclick="m430OpenRow(\'Bike\')">Öffnen</button>':'')+'</div>';
+};
+
+// 5.2.14 · Organisatorische Rehasport-Kursausfälle (getrennt von Trainingspausen).
+const M534_DEFAULT=[{id:'course-20261218',start:'2026-12-18',end:'2027-01-11',reason:'Urlaub und Personalmangel'}];
+const M534_REASONS=['Urlaub und Personalmangel','Urlaub','Personalmangel','Kurs abgesagt','Sonstiger organisatorischer Ausfall'];
+function m534Periods(){
+ const areas=validAreas(db.painAreas)?db.painAreas:defaults;
+ const stored=areas.find(x=>Array.isArray(x.motionxRehaClosures))?.motionxRehaClosures;
+ return (stored??M534_DEFAULT).filter(p=>p&&typeof p.id==='string'&&/^[a-zA-Z0-9_-]+$/.test(p.id)&&m450Date(p.start)&&m450Date(p.end)&&p.start<=p.end&&M534_REASONS.includes(p.reason)).map(p=>({...p})).sort((a,b)=>a.start.localeCompare(b.start)||a.end.localeCompare(b.end));
+}
+function m534Cancellation(date,logs=db.logs){
+ if(!m450Date(date)||new Date(date+'T12:00:00Z').getUTCDay()!==4)return null;
+ // Ein wirklich erfasstes Training hat Vorrang vor der organisatorischen Information.
+ if((logs||[]).some(l=>l&&l.date===date&&l.type==='Rehasport'&&l.studioStatus!=='skipped'))return null;
+ return m534Periods().find(p=>p.start<=date&&date<=p.end)||null;
+}
+function m534Label(p){return p.reason+' · '+germanDate(p.start)+' – '+germanDate(p.end);}
+const m534ActivitiesPrior=activities;
+activities=function(d,date=studioDate(d)){
+ const list=m534ActivitiesPrior(d,date);
+ return m534Cancellation(date)?list.filter(t=>t!=='Rehasport'):list;
+};
+const m534ActivityPanelPrior=activityPanel;
+activityPanel=function(d){
+ const p=m534Cancellation(studioDate(d));
+ return m534ActivityPanelPrior(d)+(p?'<div class="tile"><b>Rehasport · Kurs fällt aus</b><p>'+esc(m534Label(p))+'</p><small>Keine Pflicht-Einheit. Kein Nachholen erforderlich.</small></div>':'');
+};
+const m534RowsPrior=m421Rows;
+m421Rows=function(date,s){
+ const rows=m534RowsPrior(date,s),p=m534Cancellation(date);
+ if(p){
+  const row={name:'Rehasport',type:'Rehasport',route:'main',planned:false,status:'Fällt aus',courseCancelled:true,courseReason:m534Label(p)};
+  const i=rows.findIndex(r=>r.type==='Rehasport');
+  if(i>=0)rows.splice(i,1,row);else {const vp=rows.findIndex(r=>r.type?.startsWith('VP300'));rows.splice(vp<0?0:vp+1,0,row);}
+ }
+ return rows;
+};
+const m534WeekRowPrior=m429WeekRow;
+m429WeekRow=function(date,r,s,i){
+ if(!r.courseCancelled)return m534WeekRowPrior(date,r,s,i);
+ return '<div class="m41-planline"><div><b>Rehasport</b><small>'+esc(r.courseReason)+'</small></div><span class="m41-pill">Fällt aus</span></div>';
+};
+// Nur Erklärungstext anpassen; die Fahrraddauer und Belastungsentscheidung bleiben identisch.
+const m534BikePlanPrior=m523BikePlan;
+m523BikePlan=function(date,s,h=db.logs){
+ const p=m534BikePlanPrior(date,s,h);
+ return m534Cancellation(date,h)?{...p,reason:p.reason?.replace('Kürzere Ausdauer wegen VP300 und Rehasport.','Donnerstags bleibt die Ausdauerplanung unverändert. Rehasport fällt organisatorisch aus.')}:p;
+};
+const m534DailyPrior=m432DailyState;
+m432DailyState=function(s,h=[]){
+ const r=m534DailyPrior(s,h);
+ return m534Cancellation(s.date)?{...r,reason:r.reason?.replace('VP300, Indoorbike und Rehasport','VP300 und Indoorbike')}:r;
+};
+function m534CancelledDates(start,end,logs){
+ const dates=new Set();end=end<today()?end:today();
+ if(!m450Date(start)||!m450Date(end)||start>end)return [];
+ for(const p of m534Periods()){
+  const a=p.start>start?p.start:start,b=p.end<end?p.end:end;if(a>b)continue;
+  let d=m440AddDays(a,(4-new Date(a+'T12:00:00Z').getUTCDay()+7)%7);
+  while(d<=b){if(m534Cancellation(d,logs))dates.add(d);d=m440AddDays(d,7);}
+ }
+ return [...dates].sort();
+}
+const m534AggregatePrior=m440Aggregate;
+m440Aggregate=function(start,end,logs,arm={}){
+ const dates=m534CancelledDates(start,end,logs||[]),cancelled=new Set(dates);
+ // Alte manuelle Pause bleibt gespeichert, erscheint aber nicht mehr als selbst gewählte Pause.
+ const filtered=(logs||[]).filter(l=>!(l?.type==='Rehasport'&&l.studioStatus==='skipped'&&cancelled.has(l.date)));
+ const a=m534AggregatePrior(start,end,filtered,arm);a.rehaCancelled=dates.length;a.rehaCancelledDates=dates;return a;
+};
+const m534MetricRowsPrior=m440MetricRows;
+m440MetricRows=function(a,b){
+ const rows=m534MetricRowsPrior(a,b);
+ if(a.rehaCancelled||b.rehaCancelled)rows.push(['Rehasport · Kurs ausgefallen',a.rehaCancelled||0,b.rehaCancelled||0,'']);
+ return rows;
+};
+const m534SnapPrior=snapshot;
+snapshot=function(){return m534SnapPrior().map(({motionxRehaClosures,...a})=>a);};
+function m534Store(periods){
+ if((vpActive&&timer)||mx4Session?.running||mx4Bike?.start||armEnd>Date.now()||m41State?.running){alert('Bitte das laufende Training zuerst pausieren oder beenden.');return false;}
+ const old=db.painAreas,a=JSON.parse(JSON.stringify(validAreas(old)&&old.length?old:defaults));
+ a.forEach(x=>delete x.motionxRehaClosures);a[0].motionxRehaClosures=periods.map(p=>({...p}));db.painAreas=a;
+ if(!save()){db.painAreas=old;return false;}
+ render();return true;
+}
+function m534SavePeriod(){
+ const id=$('m534Id').value,start=$('m534Start').value,end=$('m534End').value,reason=$('m534Reason').value;
+ if(!m450Date(start)||!m450Date(end)||start>end){alert('Bitte einen gültigen Zeitraum eintragen: Ende am oder nach dem Beginn.');return;}
+ if(!M534_REASONS.includes(reason))return;
+ const periods=m534Periods(),next=periods.filter(p=>p.id!==id);
+ if(next.length>=50){alert('Maximal 50 Zeiträume. Bitte einen alten Zeitraum entfernen.');return;}
+ next.push({id:id||'course-'+Date.now(),start,end,reason});m534Store(next);
+}
+function m534Edit(id){
+ const p=m534Periods().find(x=>x.id===id);if(!p)return;
+ $('m534Id').value=p.id;$('m534Start').value=p.start;$('m534End').value=p.end;$('m534Reason').value=p.reason;$('m534FormTitle').textContent='Zeitraum bearbeiten';$('m534FormTitle').scrollIntoView({block:'center',behavior:'smooth'});
+}
+function m534Remove(id){if(confirm('Diesen Kursausfall entfernen? Der normale Rehasport-Plan gilt dann wieder. Gespeicherte Trainings bleiben unverändert.'))m534Store(m534Periods().filter(p=>p.id!==id));}
+function m534Settings(){
+ const periods=m534Periods();
+ return `<section class="card m430-mode" id="m534Settings"><h3>Rehasport · Kursausfälle</h3><p>Urlaub, Personalmangel oder andere organisatorische Ausfälle eintragen. An betroffenen Donnerstagen gilt Rehasport nicht als Pflicht-Einheit. Andere Trainings bleiben eingeplant.</p>${periods.length?periods.map(p=>`<div class="tile"><b>${esc(germanDate(p.start)+' – '+germanDate(p.end))}</b><p>${esc(p.reason)} · ${p.end<today()?'Beendet':p.start>today()?'Geplant':'Aktiv'}</p><button class="secondary" onclick="m534Edit('${esc(p.id)}')">Bearbeiten</button> <button class="secondary" onclick="m534Remove('${esc(p.id)}')">Entfernen</button></div>`).join(''):'<p>Keine Kursausfälle eingetragen.</p>'}<div class="tile"><h4 id="m534FormTitle">Neuen Zeitraum eintragen</h4><input type="hidden" id="m534Id" value=""><label for="m534Start">Von (einschließlich)</label><input id="m534Start" type="date" value="${today()}"><label for="m534End">Bis (einschließlich)</label><input id="m534End" type="date" value="${today()}"><label for="m534Reason">Grund</label><select id="m534Reason">${M534_REASONS.map(x=>'<option>'+esc(x)+'</option>').join('')}</select><button onclick="m534SavePeriod()">Zeitraum speichern</button> <button class="secondary" onclick="render()">Zurücksetzen</button></div></section>`;
+}
+function m534AnnotateHistory(screen){
+ for(const day of screen.querySelectorAll('.m529-day[data-m529-date]')){
+  const p=m534Cancellation(day.dataset.m529Date);if(!p)continue;
+  for(const entry of day.querySelectorAll('.m529-entry')){
+   const sum=entry.querySelector(':scope > summary'),onclick=entry.querySelector('button[onclick*="deleteLog"]')?.getAttribute('onclick')||'',id=onclick.match(/deleteLog\('([0-9]{10,16})'\)/)?.[1];
+   if(!sum||!/^Rehasport(?:\s|$)/.test(sum.textContent.trim())||!db.logs.some(l=>l.id===id&&l.date===day.dataset.m529Date&&l.type==='Rehasport'&&l.studioStatus==='skipped'))continue;
+   sum.textContent='Rehasport · Kurs ausgefallen';
+   for(const node of entry.querySelectorAll('p,small'))if(/^Bewusst pausiert\b/i.test(node.textContent.trim())){node.textContent=node.textContent.replace(/Bewusst pausiert/i,'Kurs ausgefallen');}
+   entry.insertAdjacentHTML('beforeend','<small>'+esc(m534Label(p))+' · Organisatorischer Ausfall; kein Trainingsabzug.</small>');
+  }
+ }
+}
+const m534RenderPrior=render;
+render=function(...args){
+ const result=m534RenderPrior(...args),screen=$('screen');if(!screen)return result;
+ if(page==='Einstellungen'&&!$('m534Settings')){const mode=screen.querySelector('.m430-mode');if(mode)mode.insertAdjacentHTML('afterend',m534Settings());else screen.insertAdjacentHTML('beforeend',m534Settings());}
+ if(page==='Verlauf')m534AnnotateHistory(screen);
+ return result;
 };
 
 render();
